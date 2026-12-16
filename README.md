@@ -39,7 +39,7 @@ Le dépôt contient des traitements autour de plusieurs sujets :
 - statistiques individuelles de joueurs ;
 - transformations Bronze → Silver → Gold.
 
-Les DAGs de statistiques prévoient notamment les compétitions suivantes : Top 14, Pro D2, Premiership, Champions Cup, Challenge Cup et United Rugby Championship (URC). Un DAG complet est généré pour chaque couple compétition/saison configuré dans `airflow/dags/dag-player-stats.py` ; les tâches et leurs dépendances sont définies une seule fois puis réutilisées. Chaque DAG peut être déclenché manuellement et dispose de ses propres statuts et logs de tâches.
+Les DAGs de statistiques prévoient notamment les compétitions suivantes : Top 14, Pro D2, Premiership, Champions Cup, Challenge Cup et United Rugby Championship (URC). Un DAG complet est généré pour chaque couple compétition/saison configuré dans `airflow/dags/dag-stats-pipeline.py` ; les tâches et leurs dépendances sont définies une seule fois puis réutilisées. Chaque DAG peut être déclenché manuellement et dispose de ses propres statuts et logs de tâches.
 
 ## Technologies
 
@@ -52,37 +52,46 @@ Les DAGs de statistiques prévoient notamment les compétitions suivantes : Top 
 | Qualité du code et tests | Ruff, pytest |
 | Exécution reproductible | Docker, GitHub Actions |
 
-## Démarrer en local avec Docker Compose
+## Déploiement
 
-Tout tourne sur ta machine dans un seul conteneur : Airflow, le code Python et dbt. Compose construit l'image du projet, conserve l'état d'Airflow et stocke les données dans le dossier local `data/`. Il n'est pas nécessaire de lancer une commande Airflow séparément.
+Le pipeline tourne sur Azure, réparti sur deux machines virtuelles :
 
-```bash
-mkdir -p data
-export AIRFLOW_UID="$(id -u)"
-docker compose up --build -d
+| Composant | Rôle |
+|---|---|
+| VM Airflow | Héberge Apache Airflow dans un conteneur Docker. Orchestre les DAGs, n'exécute pas le code métier. |
+| VM worker | Exécute chaque tâche dans un conteneur de l'image `rugby-data-stats`, lancé à distance par Airflow (`DockerOperator`). |
+| Partage de fichiers Azure | Stocke toutes les données (Bronze, Silver, Gold, référentiels, logs). Monté sur la VM worker, puis dans chaque conteneur sur `/app/data`. |
+
+```mermaid
+flowchart LR
+    G["GitHub Actions"] -- "image Docker" --> R["GHCR"]
+    A["VM Airflow<br/>Apache Airflow"] -- "DockerOperator (SSH)" --> W["VM worker<br/>conteneurs ETL + dbt"]
+    R -- "pull" --> W
+    W <--> F["Azure File Share<br/>Bronze / Silver / Gold"]
 ```
 
-Ouvre ensuite `http://localhost:8081`. Au premier démarrage, Airflow crée un compte administrateur et affiche ses identifiants dans les logs :
+L'image construite par le `Dockerfile` est l'image du worker : elle contient le code ETL et dbt, mais pas Airflow. À chaque push sur `main`, GitHub Actions la construit, la teste puis la publie sur GHCR. Au début de chaque exécution, le DAG fait un pull de la dernière version sur la VM worker.
+
+L'environnement (`DEV`, `INT`, `AP`, `PROD`) est choisi avec la Variable Airflow `ENV`.
+
+## Exécuter une tâche en local
+
+Chaque étape peut être lancée sans Airflow, avec le même point d'entrée que celui utilisé par les DAGs :
 
 ```bash
-docker compose logs airflow
+export RUGBY_DATA_DIR="$PWD/data"
+python -m src.utils.project_task src.match_calendar.raw_to_bronze.run DEV top-14 2026-2027
 ```
 
-Commandes courantes :
+Ou à travers l'image Docker :
 
 ```bash
-docker compose stop       # arrêter sans supprimer le conteneur
-docker compose start      # redémarrer
-docker compose down       # supprimer le conteneur, garder l'état Airflow
-docker compose up -d      # recréer/démarrer en arrière-plan
-docker compose logs -f airflow
+docker build -t rugby-data-stats:local .
+docker run --rm -v "$PWD/data:/app/data" rugby-data-stats:local \
+  python -m src.utils.project_task src.match_calendar.raw_to_bronze.run DEV top-14 2026-2027
 ```
 
-Les données de pipeline restent dans `data/` et l'état d'Airflow (base locale, compte et journaux) dans un volume Docker nommé. `docker compose down -v` supprime aussi ce volume et réinitialise Airflow. Le port est limité à la machine locale ; `AIRFLOW_PORT` permet de le changer si `8081` est déjà pris.
-
-Le dossier de données par défaut est `data/` à la racine du dépôt. `RUGBY_DATA_DIR` permet de le déplacer ; Compose le configure pour pointer vers le dossier monté dans le conteneur. Le même réglage fonctionne lors d'une exécution Python hors Docker.
-
-> **Note :** cette configuration `standalone` avec SQLite est destinée au développement et à une utilisation locale, pas à un déploiement de production. L'image reste autonome et peut être reconstruite ailleurs avec Docker Compose.
+Les étapes `silver_to_gold` demandent `dbt` dans le `PATH` (voir `requirements-dbt.txt`, à installer dans un environnement séparé).
 
 ## Tests et contrôles
 
