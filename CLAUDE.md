@@ -65,7 +65,7 @@ Les étapes communiquent par le système de fichiers, sans base de données. Une
 - Ruff ignore `I001` dans `airflow/dags/` (le dossier `airflow/` local fausse le tri des imports). `other/` contient d'anciens scripts exclus du lint.
 
 ### Déploiement : deux VMs sur Azure
-- **VM-1 (Airflow)** : Airflow tourne dans son propre conteneur Docker. Il ne fait qu'orchestrer et n'exécute pas le code ETL.
+- **VM-1 (Airflow)** : Airflow tourne dans son propre conteneur Docker, et les DAGs de `airflow/dags/` sont déployés sur cette VM. Il ne fait qu'orchestrer et n'exécute pas le code ETL. Aujourd'hui la CI/CD ne déploie que l'image du worker ; il est prévu que le CD publie aussi sur GHCR ce dont la VM-1 a besoin (DAGs / image Airflow), et que la VM-1 le récupère depuis GHCR. C'est déjà représenté dans le schéma de `docs/index.html`, mais pas encore implémenté.
 - **VM-2 (worker, `DOCKER_URL` dans le DAG)** : exécute chaque tâche dans un conteneur de l'image `rugby-data-stats`.
 - **Stockage** : les données (Bronze/Silver/Gold, context, logs, errors) sont sur un **partage de fichiers Azure** (Azure File Share), monté sur VM-2 dans `/media/projects/rugby_data_platform`, puis monté dans chaque conteneur sur `/app/data` (= `RUGBY_DATA_DIR`). Comme c'est un partage réseau, il ne faut pas compter sur les verrous de fichiers ni sur des renommages atomiques.
 

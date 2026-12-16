@@ -110,12 +110,6 @@
     .button:hover { transform: translateY(-2px); background: var(--green); }
     .button.secondary { border-color: var(--line); background: transparent; color: var(--ink); }
     .button.secondary:hover { background: white; }
-    .hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 25px; }
-    .pill {
-      padding: 5px 10px; border: 1px solid var(--line); border-radius: 999px;
-      background: rgb(255 254 250 / 75%); color: #34443a;
-      font-size: .72rem; font-weight: 700;
-    }
 
     /* Architecture overview */
     .architecture-card {
@@ -162,7 +156,6 @@
 
     section { scroll-margin-top: 25px; }
     .section { padding-block: 88px; }
-    .section#architecture { padding-top: 48px; }
     .section-heading {
       margin-bottom: 34px;
     }
@@ -182,7 +175,7 @@
     .layers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .layer-card {
       overflow: hidden; border: 1px solid var(--line); border-radius: 11px;
-      background: var(--surface);
+      background: var(--surface); color: var(--ink);
     }
     .layer-top { height: 5px; }
     .layer-top.bronze { background: #bd885c; }
@@ -330,6 +323,7 @@
     .dark-section { background: var(--green-dark); color: white; }
     .dark-section .kicker { color: var(--lime); }
     .dark-section .section-intro { color: #bfd0c3; }
+    .dark-section .report-note { color: #bfd0c3; }
     .orchestration-layout { display: grid; gap: 18px; }
     .dark-card {
       padding: 25px; border: 1px solid rgb(255 255 255 / 15%);
@@ -365,10 +359,10 @@
     .task small { display: block; color: #bfd0c3; font-size: .68rem; }
     .tech-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
     .tech-card {
-      min-height: 116px; padding: 19px; border: 1px solid rgb(255 255 255 / 15%);
-      border-radius: 9px; background: rgb(255 255 255 / 5%);
+      min-height: 116px; padding: 19px; border: 1px solid var(--line);
+      border-radius: 9px; background: var(--surface);
     }
-    .tech-card span { display: block; margin-bottom: 11px; color: #b7c8bb; font-size: .67rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+    .tech-card span { display: block; margin-bottom: 11px; color: var(--muted); font-size: .67rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
     .tech-card strong { font-size: .94rem; letter-spacing: -.02em; }
 
     /* Analytics */
@@ -396,22 +390,113 @@
     .report-note { margin: 30px 0 10px; color: var(--muted); font-size: .8rem; }
 
     /* Reproducibility */
-    .details { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    .detail-card { padding: clamp(22px, 3vw, 30px); border: 1px solid var(--line); border-radius: 11px; background: var(--surface); }
-    .detail-card h3 { margin-bottom: 9px; font-size: 1.12rem; }
-    .detail-card > p { color: var(--muted); font-size: .85rem; }
     pre.code {
       overflow-x: auto; margin: 17px 0 0; padding: 16px;
       border-radius: 8px; background: #17231d; color: #e0eddf;
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: .72rem; line-height: 1.75;
     }
-    .check-list { display: grid; gap: 9px; margin: 17px 0 0; padding: 0; list-style: none; }
-    .check-list li { display: flex; gap: 9px; color: #405047; font-size: .82rem; }
-    .check-list li::before { color: var(--green); content: "✓"; font-weight: 850; }
-    .envs { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 17px; }
-    .env { padding: 5px 9px; border-radius: 5px; background: #e9eee5; color: var(--green-dark); font-size: .68rem; font-weight: 800; }
     .note { margin-top: 15px; padding: 13px 15px; border-left: 3px solid var(--orange); background: #f7f0e9; color: #596159; font-size: .77rem; }
+
+    /* Infrastructure */
+    .infra {
+      --flow: #9bb3bf;
+      display: grid; max-width: 1000px; margin: 24px auto 0;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 290px) 110px minmax(0, 290px) minmax(0, 1fr);
+    }
+    .infra > * { position: relative; z-index: 1; min-width: 0; }
+    .infra .center { grid-column: 2 / 5; justify-self: center; width: min(100%, 400px); }
+    .infra-node {
+      display: flex; flex-direction: column; justify-content: center;
+      padding: 13px 15px; border: 1px solid var(--line); border-top: 3px solid var(--green);
+      border-radius: 9px; background: #f8f8f3;
+    }
+    .infra-node .route-label { margin-bottom: 6px; }
+    .infra-node strong { color: #293b30; font-size: .86rem; line-height: 1.3; }
+    .infra-node small { display: block; margin-top: 5px; color: var(--muted); font-size: .7rem; line-height: 1.45; }
+    .infra-node.local { border-top-color: #737d8b; }
+    .infra-node.azure { justify-content: flex-start; border-top-color: #4f8fad; background: var(--surface); }
+    .infra-node.storage { border-top-color: #c7a64c; background: var(--surface); }
+    .infra-down {
+      display: flex; align-items: center; justify-content: center; gap: 9px;
+      min-height: 42px; color: #839187;
+    }
+    .infra-down i, .infra-side i, .infra-fork i { font-size: 1.05rem; font-style: normal; font-weight: 750; line-height: 1; }
+    .infra-down span, .infra-side span, .infra-fork span {
+      color: #6f7d74; font-size: .56rem; font-weight: 850; letter-spacing: .07em;
+      line-height: 1.3; text-transform: uppercase;
+    }
+    .infra-side {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 3px; padding-inline: 6px; color: #839187; text-align: center;
+    }
+    /* Embranchement GHCR → VM-1 et VM-2 */
+    .infra-fork { min-height: 96px; }
+    .infra-fork.left::before, .infra-fork.right::before {
+      position: absolute; top: 28px; bottom: 14px; content: "";
+      border-top: 2px dashed var(--flow);
+    }
+    .infra-fork.left::before { left: 50%; right: 0; border-left: 2px dashed var(--flow); border-top-left-radius: 10px; }
+    .infra-fork.right::before { left: 0; right: 50%; border-right: 2px dashed var(--flow); border-top-right-radius: 10px; }
+    .infra-fork.left i, .infra-fork.right i { position: absolute; bottom: -4px; left: 50%; color: #607a86; transform: translateX(-50%); }
+    .infra-fork.mid::before { position: absolute; top: 28px; left: 0; right: 0; border-top: 2px dashed var(--flow); content: ""; }
+    .infra-fork.mid::after { position: absolute; top: 0; height: 28px; left: 50%; border-left: 2px dashed var(--flow); content: ""; }
+    .infra-fork.mid span { position: absolute; top: 36px; left: 0; right: 0; color: #607a86; text-align: center; }
+    /* Cadres GitHub et Azure */
+    .infra-zone {
+      grid-column: 1 / 6; z-index: 0 !important;
+      margin: 0 -16px -18px; border: 1px solid; border-radius: 12px;
+    }
+    .infra-zone.github { grid-row: 3 / 9; border-color: rgb(36 41 47 / 22%); background: rgb(36 41 47 / 4.5%); }
+    .infra-zone.azure { grid-row: 10 / 14; border-color: rgb(79 143 173 / 35%); background: rgb(139 184 200 / 12%); }
+    .infra-zone-head {
+      grid-column: 1 / 6; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px;
+      padding: 14px 0 16px;
+    }
+    .infra-zone-head .kicker { display: inline-flex; align-items: center; gap: 8px; margin: 0; font-size: .7rem; }
+    .infra-logo { width: 18px; height: 18px; flex: 0 0 auto; }
+    .infra-tool { display: inline-flex; align-items: center; gap: 7px; }
+    .infra-zone-note {
+      grid-column: 2; grid-row: 12 / 14; align-self: center; margin: 0; padding: 14px 18px 0 0;
+      border-left: 0; color: var(--muted); font-size: .78rem; line-height: 1.6;
+    }
+    .infra-zone-head.github .kicker { color: #24292f; }
+    .infra-zone-head.azure .kicker { color: #33708d; }
+    .docker-tag {
+      display: inline-flex; align-items: center; gap: 5px; color: #1d63ed;
+      font-size: .55rem; font-weight: 850; letter-spacing: .08em; text-transform: uppercase;
+    }
+    .docker-tag svg { width: 17px; height: 12px; flex: 0 0 auto; }
+    .infra-containers { display: grid; gap: 5px; margin-top: 10px; }
+    .infra-container {
+      display: grid; gap: 2px; padding: 7px 9px;
+      border: 1px dashed rgb(29 99 237 / 45%); border-radius: 7px; background: #f1f5fe;
+    }
+    .infra-container strong { font-size: .74rem; }
+    .infra-container.stacked {
+      margin-bottom: 10px;
+      box-shadow: 5px 5px 0 -1px #f1f5fe, 5px 5px 0 0 rgb(29 99 237 / 35%),
+                  10px 10px 0 -1px #f1f5fe, 10px 10px 0 0 rgb(29 99 237 / 22%);
+    }
+    .infra-node .infra-container small { margin-top: 0; font-size: .63rem; }
+    .infra-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; margin-top: 30px; color: var(--muted); font-size: .72rem; }
+    .infra-legend .swatch { display: inline-block; width: 22px; height: 13px; margin-right: 7px; vertical-align: -2px; border: 1px dashed rgb(29 99 237 / 55%); border-radius: 4px; background: #f1f5fe; }
+    .infra-legend .swatch.vm { border: 1px solid var(--line); border-top: 3px solid #4f8fad; background: var(--surface); }
+    .mobile-only { display: none !important; }
+    @media (max-width: 760px) {
+      .mobile-only { display: flex !important; }
+      small.mobile-only { display: block !important; }
+      .infra { grid-template-columns: 1fr; }
+      .infra > * { grid-column: 1 !important; grid-row: auto !important; }
+      .infra .center { width: 100%; }
+      .infra-zone, .infra-fork { display: none !important; }
+      .infra-side { flex-direction: row; gap: 9px; min-height: 42px; }
+      .infra-side i { transform: rotate(90deg); }
+      .infra-zone-head { margin: 14px 0 10px; padding: 9px 12px; border-radius: 8px; }
+      .infra-zone-head.github { background: rgb(36 41 47 / 6%); }
+      .infra-zone-head.azure { background: rgb(139 184 200 / 18%); }
+      .infra-zone-note { padding: 0 2px 12px; }
+    }
 
     .legal {
       max-width: 850px; margin: 0 auto; padding: 28px;
@@ -479,7 +564,7 @@
       .arch-row.data-layer { grid-template-columns: 64px 1fr; }
       .arch-name { font-size: .8rem; }
       .arch-detail { font-size: .64rem; }
-      .tech-grid, .details { grid-template-columns: 1fr; }
+      .tech-grid { grid-template-columns: 1fr; }
       .footer { flex-direction: column; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -504,9 +589,9 @@
       <a href="#architecture">Architecture</a>
       <a href="#medallion">Data processing</a>
       <a href="#orchestration">Orchestration</a>
+      <a href="#reproductibilite">DevOps</a>
       <a href="#analytics">Analytics</a>
       <a href="#stack">Stack technique</a>
-      <a href="#reproductibilite">DevOps</a>
     </nav>
   </header>
 
@@ -526,13 +611,6 @@
             Voir le code sur GitHub <span aria-hidden="true">↗</span>
           </a>
           <a class="button secondary" href="#architecture">Explorer l'architecture <span aria-hidden="true">↓</span></a>
-        </div>
-        <div class="hero-meta" aria-label="Technologies principales">
-          <span class="pill">Python</span>
-          <span class="pill">Apache Airflow</span>
-          <span class="pill">dbt Core</span>
-          <span class="pill">DuckDB</span>
-          <span class="pill">Power BI</span>
         </div>
       </div>
 
@@ -577,63 +655,65 @@
       </aside>
     </section>
 
-    <section class="wrap section" id="architecture">
-      <div class="section-heading">
-        <p class="kicker">01 / Architecture</p>
-        <p class="section-intro">
-          L'architecture médaillon organise les données en trois couches : les
-          données brutes sont stockées en zone Bronze, les données nettoyées et structurées en zone Silver, les données
-          agrégées préparées pour l'analyse en zone Gold.
-        </p>
-      </div>
+    <section class="dark-section section" id="architecture">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="kicker">01 / Architecture</p>
+          <p class="section-intro">
+            L'architecture médaillon organise les données en trois couches : les
+            données brutes sont stockées en zone Bronze, les données nettoyées et structurées en zone Silver, les données
+            agrégées préparées pour l'analyse en zone Gold.
+          </p>
+        </div>
 
-      <div class="layers">
-        <article class="layer-card">
-          <div class="layer-top bronze"></div>
-          <div class="layer-content">
-            <div class="layer-label"><strong>BRONZE</strong><span>Zone de stockage brut</span></div>
-            <h3>Conserver les données collectées</h3>
-            <p>La zone Bronze constitue le point d'entrée des données dans la plateforme et conserve les éléments issus de la collecte.</p>
-            <ul class="layer-list">
-              <li>Extraction depuis les sources web</li>
-              <li>Conservation des données brutes</li>
-              <li>Organisation par compétition et saison</li>
-            </ul>
-            <span class="format">JSON · HTML </span>
-          </div>
-        </article>
-        <article class="layer-card">
-          <div class="layer-top silver"></div>
-          <div class="layer-content">
-            <div class="layer-label"><strong>SILVER</strong><span>Zone de transformation</span></div>
-            <h3>Structurer les données</h3>
-            <p>Les données sont nettoyées et structurées afin de les rendre cohérentes et réutilisables.</p>
-            <ul class="layer-list">
-              <li>Nettoyage et normalisation</li>
-              <li>Structuration des entités</li>
-              <li>Préparation des données métier</li>
-            </ul>
-            <span class="format">JSON</span>
-          </div>
-        </article>
-        <article class="layer-card">
-          <div class="layer-top gold"></div>
-          <div class="layer-content">
-            <div class="layer-label"><strong>GOLD</strong><span>Zone analytique</span></div>
-            <h3>Préparer les données analytiques</h3>
-            <p>La couche Gold rassemble les transformations et agrégations nécessaires à l'exploitation des statistiques individuelles.</p>
-            <ul class="layer-list">
-              <li>Modélisation des statistiques</li>
-              <li>Jeux de données agrégés</li>
-              <li>Préparation pour l'analyse</li>
-            </ul>
-            <span class="format">Parquet · JSON · CSV</span>
-          </div>
-        </article>
+        <div class="layers">
+          <article class="layer-card">
+            <div class="layer-top bronze"></div>
+            <div class="layer-content">
+              <div class="layer-label"><strong>BRONZE</strong><span>Zone de stockage brut</span></div>
+              <h3>Conserver les données collectées</h3>
+              <p>La zone Bronze constitue le point d'entrée des données dans la plateforme et conserve les éléments issus de la collecte.</p>
+              <ul class="layer-list">
+                <li>Extraction depuis les sources web</li>
+                <li>Conservation des données brutes</li>
+                <li>Organisation par compétition et saison</li>
+              </ul>
+              <span class="format">JSON · HTML </span>
+            </div>
+          </article>
+          <article class="layer-card">
+            <div class="layer-top silver"></div>
+            <div class="layer-content">
+              <div class="layer-label"><strong>SILVER</strong><span>Zone de transformation</span></div>
+              <h3>Structurer les données</h3>
+              <p>Les données sont nettoyées et structurées afin de les rendre cohérentes et réutilisables.</p>
+              <ul class="layer-list">
+                <li>Nettoyage et normalisation</li>
+                <li>Structuration des entités</li>
+                <li>Préparation des données métier</li>
+              </ul>
+              <span class="format">JSON</span>
+            </div>
+          </article>
+          <article class="layer-card">
+            <div class="layer-top gold"></div>
+            <div class="layer-content">
+              <div class="layer-label"><strong>GOLD</strong><span>Zone analytique</span></div>
+              <h3>Préparer les données analytiques</h3>
+              <p>La couche Gold rassemble les transformations et agrégations nécessaires à l'exploitation des statistiques individuelles.</p>
+              <ul class="layer-list">
+                <li>Modélisation des statistiques</li>
+                <li>Jeux de données agrégés</li>
+                <li>Préparation pour l'analyse</li>
+              </ul>
+              <span class="format">Parquet · JSON · CSV</span>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="wrap section" id="medallion" style="padding-top:28px">
+    <section class="wrap section" id="medallion">
       <div class="section-heading">
         <p class="kicker">02 / Data processing</p>
         <p class="section-intro">
@@ -873,116 +953,153 @@
       </div>
     </section>
 
-    <section class="wrap section" id="analytics">
-      <div class="section-heading">
-        <p class="kicker">04 / Analytics</p>
-        <p class="section-intro">
-          Le rapport Power BI Rugby Data Analytics permet d’explorer les statistiques des joueurs et des équipes à l’aide
-          de filtres et d’indicateurs configurables. Comparaison de joueurs, choix des statistiques
-          à analyser, résultats en cumul ou par 80 minutes : l’exploration des données est entièrement paramétrable en fonction des axes d'analyse souhaités.
-        </p>
-      </div>
-
-      <div class="pbix-download">
-        <p>
-          <strong>Explorer le rapport dans Power BI Desktop</strong>
-          Téléchargez le fichier source du rapport (.pbix).
-        </p>
-        <a href="./assets/rugby_data_analytics.pbix" download="rugby_data_analytics.pbix">
-          Télécharger le fichier PBIX <span aria-hidden="true">↓</span>
-        </a>
-      </div>
-
-      <p class="report-note">
-        Aperçu du rapport Power BI Rugby Data Analytics. Pour interagir avec les filtres et les graphiques,
-        téléchargez le fichier PBIX ci-dessus.
-      </p>
-      <figure class="report-preview">
-        <img
-          src="./assets/powerbi-report-preview.gif"
-          alt="Aperçu animé de trois pages du rapport Power BI : vue d’ensemble, comparaison des joueurs et nuage de points."
-          width="1119"
-          height="632"
-          loading="lazy"
-        >
-      </figure>
-    </section>
-
-    <section class="dark-section section" id="stack">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="kicker">05 / Stack technique</p>
-          <p class="section-intro">
-            Chaque technologie répond à une étape du cycle de vie des données : Python assure
-            la collecte et les transformations, Airflow orchestre les traitements, dbt et DuckDB
-            contribuent à la modélisation, et Power BI restitue les analyses.
-          </p>
-        </div>
-        <div class="tech-grid">
-          <article class="tech-card"><span>Ingestion & parsing</span><strong>Python · Requests<br>BeautifulSoup · Selenium</strong></article>
-          <article class="tech-card"><span>Orchestration</span><strong>Apache Airflow</strong></article>
-          <article class="tech-card"><span>Data transformation</span><strong>Python · pandas</strong></article>
-          <article class="tech-card"><span>Data modeling</span><strong>dbt Core</strong></article>
-          <article class="tech-card"><span>Moteur analytique</span><strong>DuckDB</strong></article>
-          <article class="tech-card"><span>Formats de données</span><strong>JSON · Parquet</strong></article>
-          <article class="tech-card"><span>Visualisation</span><strong>Microsoft Power BI</strong></article>
-          <article class="tech-card"><span>Containerisation</span><strong>Docker</strong></article>
-          <article class="tech-card"><span>Tests & qualité</span><strong>Ruff · pytest</strong></article>
-        </div>
-      </div>
-    </section>
-
     <section class="wrap section" id="reproductibilite">
       <div class="section-heading">
-        <p class="kicker">06 / Engineering practices</p>
+        <p class="kicker">04 / DevOps</p>
         <p class="section-intro">
-          Le dépôt facilite l'exécution locale et la validation du projet grâce à Docker,
-          aux tests Python, aux contrôles Ruff et aux vérifications automatisées de la CI.
-          Ces pratiques contribuent à rendre les traitements plus faciles à maintenir et à vérifier.
+          Le pipeline est déployé sur Microsoft Azure. Une chaîne CI/CD GitHub Actions teste le code,
+          construit l'image Docker du projet et la publie sur GitHub Container Registry. Airflow orchestre
+          les traitements depuis une première machine virtuelle et les exécute dans des conteneurs sur une seconde.
         </p>
       </div>
 
-      <div class="details">
-        <article class="detail-card">
-          <h3>Exécution avec Docker</h3>
-          <p>
-            L'environnement conteneurisé permet de construire l'image du projet et de lancer
-            Airflow en mode standalone. Les données locales sont persistées dans un volume monté.
-          </p>
-          <pre class="code"><code>docker build -t rugby-data .
+          <div class="infra" role="img" aria-label="Schéma de l'infrastructure, de haut en bas : VS Code, puis sur GitHub le dépôt Git, la CI/CD GitHub Actions et le registre GHCR où sont publiées les images Docker. Sur Microsoft Azure, les deux machines virtuelles récupèrent leurs images depuis GHCR : la VM-1 fait tourner Airflow dans un conteneur Docker et lance via DockerOperator un conteneur par tâche sur la VM-2. Les données sont sur un partage de fichiers Azure monté dans les conteneurs.">
+            <div class="infra-zone github" aria-hidden="true"></div>
+            <div class="infra-zone azure" aria-hidden="true"></div>
 
-mkdir -p data
+            <div class="infra-node local center" style="grid-row:1">
+              <span class="route-label">Développement</span>
+              <strong class="infra-tool"><img class="infra-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="">VS Code</strong>
+              <small>Poste local, branche dev</small>
+            </div>
+            <div class="infra-down center" style="grid-row:2" aria-hidden="true"><i>↓</i><span>push</span></div>
 
-docker run --rm -p 8080:8080 \
-  -e AIRFLOW_VAR_ENV=DEV \
-  -v "$PWD/data:/Volumes/rugby_data" \
-  rugby-data airflow standalone</code></pre>
-          <p class="note">
-            L'interface Airflow est accessible sur <strong>http://localhost:8080</strong>.
-            Les chemins de données du projet sont configurés à partir de
-            <code>/Volumes/rugby_data</code>.
-          </p>
-        </article>
+            <div class="infra-zone-head github" style="grid-row:3">
+              <p class="kicker"><img class="infra-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="">GitHub</p>
+            </div>
+            <div class="infra-node center" style="grid-row:4">
+              <span class="route-label">Dépôt de code</span>
+              <strong>Git</strong>
+              <small>Pull request dev → main</small>
+            </div>
+            <div class="infra-down center" style="grid-row:5" aria-hidden="true"><i>↓</i><span>merge sur main</span></div>
+            <div class="infra-node center" style="grid-row:6">
+              <span class="route-label">CI/CD</span>
+              <strong>GitHub Actions</strong>
+              <small>Tests et lint, puis build et smoke test des images Docker</small>
+            </div>
+            <div class="infra-down center" style="grid-row:7" aria-hidden="true"><i>↓</i><span>publie les images</span></div>
+            <div class="infra-node center" style="grid-row:8">
+              <span class="route-label">Registre d'images</span>
+              <strong>GHCR</strong>
+              <small>Images Docker du projet, versionnées</small>
+            </div>
 
-        <article class="detail-card">
-          <h3>Contrôles automatisés</h3>
-          <p>
-            Des vérifications sont intégrées au dépôt afin de contrôler le code Python,
-            les modèles dbt et le démarrage des composants principaux.
-          </p>
-          <ul class="check-list">
-            <li>Ruff pour les vérifications statiques</li>
-            <li>pytest pour les tests Python</li>
-            <li>dbt parse pour valider les modèles</li>
-            <li>Smoke test Docker sans accès réseau</li>
-          </ul>
-          <div class="envs" aria-label="Environnements configurés">
-            <span class="env">DEV</span>
-            <span class="env">INT</span>
-            <span class="env">AP</span>
-            <span class="env">PROD</span>
+            <div class="infra-fork left" style="grid-column:2;grid-row:9" aria-hidden="true"><i>↓</i></div>
+            <div class="infra-fork mid" style="grid-column:3;grid-row:9" aria-hidden="true"><span>pull des<br>images</span></div>
+            <div class="infra-fork right" style="grid-column:4;grid-row:9" aria-hidden="true"><i>↓</i></div>
+            <div class="infra-down center mobile-only" style="grid-row:9" aria-hidden="true"><i>↓</i><span>pull des images</span></div>
+
+            <div class="infra-zone-head azure" style="grid-row:10">
+              <p class="kicker"><img class="infra-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azure/azure-original.svg" alt="">Microsoft Azure</p>
+            </div>
+            <p class="infra-zone-note">
+              Orchestration et exécution séparées sur deux machines virtuelles.
+              Tous les services tournent dans des conteneurs Docker.
+            </p>
+            <div class="infra-node azure" style="grid-column:2;grid-row:11">
+              <span class="route-label">Orchestration</span>
+              <strong>VM-1</strong>
+              <div class="infra-containers">
+                <div class="infra-container">
+                  <span class="docker-tag"><svg viewBox="0 0 24 16" aria-hidden="true"><g fill="currentColor"><rect x="4" y="5" width="3" height="3" rx=".4"/><rect x="8" y="5" width="3" height="3" rx=".4"/><rect x="12" y="5" width="3" height="3" rx=".4"/><rect x="8" y="1" width="3" height="3" rx=".4"/><path d="M1 9.2h21.5c-.4 3.6-4.6 6-10 6C6.3 15.2 2.2 13 1 9.2z"/></g></svg>Conteneur Docker</span>
+                  <strong>Apache Airflow</strong>
+                  <small>Image Airflow et DAGs</small>
+                </div>
+              </div>
+            </div>
+            <div class="infra-side" style="grid-column:3;grid-row:11" aria-hidden="true"><i>→</i><span>Docker<br>Operator</span></div>
+            <div class="infra-node azure" style="grid-column:4;grid-row:11">
+              <span class="route-label">Exécution</span>
+              <strong>VM-2 (worker)</strong>
+              <div class="infra-containers">
+                <div class="infra-container stacked">
+                  <span class="docker-tag"><svg viewBox="0 0 24 16" aria-hidden="true"><g fill="currentColor"><rect x="4" y="5" width="3" height="3" rx=".4"/><rect x="8" y="5" width="3" height="3" rx=".4"/><rect x="12" y="5" width="3" height="3" rx=".4"/><rect x="8" y="1" width="3" height="3" rx=".4"/><path d="M1 9.2h21.5c-.4 3.6-4.6 6-10 6C6.3 15.2 2.2 13 1 9.2z"/></g></svg>Conteneur Docker</span>
+                  <strong>Tâche ETL</strong>
+                  <small>Un conteneur éphémère par tâche</small>
+                </div>
+              </div>
+            </div>
+            <div class="infra-down" style="grid-column:4;grid-row:12" aria-hidden="true"><i>↕</i><span>volume monté</span></div>
+            <div class="infra-node storage" style="grid-column:4;grid-row:13">
+              <span class="route-label">Stockage</span>
+              <strong>Azure Files</strong>
+              <small>Zones Bronze, Silver, Gold et logs</small>
+            </div>
           </div>
-        </article>
+
+          <div class="infra-legend" aria-hidden="true">
+            <span><i class="swatch vm"></i>Machine virtuelle Azure</span>
+            <span><i class="swatch"></i>Conteneur Docker</span>
+          </div>
+    </section>
+
+    <section class="dark-section section" id="analytics">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="kicker">05 / Analytics</p>
+          <p class="section-intro">
+            Le rapport Power BI Rugby Data Analytics permet d’explorer les statistiques des joueurs et des équipes à l’aide
+            de filtres et d’indicateurs configurables. Comparaison de joueurs, choix des statistiques
+            à analyser, résultats en cumul ou par 80 minutes : l’exploration des données est entièrement paramétrable en fonction des axes d'analyse souhaités.
+          </p>
+        </div>
+
+        <div class="pbix-download">
+          <p>
+            <strong>Explorer le rapport dans Power BI Desktop</strong>
+            Téléchargez le fichier source du rapport (.pbix).
+          </p>
+          <a href="./assets/rugby_data_analytics.pbix" download="rugby_data_analytics.pbix">
+            Télécharger le fichier PBIX <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <p class="report-note">
+          Aperçu du rapport Power BI Rugby Data Analytics. Pour interagir avec les filtres et les graphiques,
+          téléchargez le fichier PBIX ci-dessus.
+        </p>
+        <figure class="report-preview">
+          <img
+            src="./assets/powerbi-report-preview.gif"
+            alt="Aperçu animé de trois pages du rapport Power BI : vue d’ensemble, comparaison des joueurs et nuage de points."
+            width="1119"
+            height="632"
+            loading="lazy"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap section" id="stack">
+      <div class="section-heading">
+        <p class="kicker">06 / Stack technique</p>
+        <p class="section-intro">
+          Chaque technologie répond à une étape du cycle de vie des données : Python assure
+          la collecte et les transformations, Airflow orchestre les traitements, dbt et DuckDB
+          contribuent à la modélisation, et Power BI restitue les analyses.
+        </p>
+      </div>
+      <div class="tech-grid">
+        <article class="tech-card"><span>Ingestion & parsing</span><strong>Python · Requests<br>BeautifulSoup · Selenium</strong></article>
+        <article class="tech-card"><span>Orchestration</span><strong>Apache Airflow</strong></article>
+        <article class="tech-card"><span>Data transformation</span><strong>Python · pandas</strong></article>
+        <article class="tech-card"><span>Data modeling</span><strong>dbt Core</strong></article>
+        <article class="tech-card"><span>Moteur analytique</span><strong>DuckDB</strong></article>
+        <article class="tech-card"><span>Formats de données</span><strong>JSON · Parquet</strong></article>
+        <article class="tech-card"><span>Visualisation</span><strong>Microsoft Power BI</strong></article>
+        <article class="tech-card"><span>Containerisation</span><strong>Docker</strong></article>
+        <article class="tech-card"><span>Tests & qualité</span><strong>Ruff · pytest</strong></article>
       </div>
     </section>
 
