@@ -374,13 +374,22 @@
     }
     .pbix-download p { margin: 0; color: var(--muted); font-size: .82rem; }
     .pbix-download strong { display: block; margin-bottom: 4px; color: var(--green-dark); font-size: .93rem; }
-    .pbix-download a {
-      display: inline-flex; flex: 0 0 auto; align-items: center; gap: 9px;
+    .pbix-download .pbix-button {
+      position: relative; display: inline-flex; flex: 0 0 auto; align-items: center; gap: 9px;
       padding: 10px 14px; border-radius: 7px; background: var(--green-dark);
       color: white; font-size: .78rem; font-weight: 800; text-decoration: none;
     }
-    .pbix-download a:hover { background: var(--green); }
-    .pbix-download a:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+    .pbix-download .pbix-button:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+    .pbix-download .pbix-button.is-disabled { background: #c9cec7; color: #6f776f; cursor: not-allowed; }
+    .pbix-button[data-tooltip]::after {
+      position: absolute; top: 50%; right: calc(100% + 10px); z-index: 5;
+      padding: 6px 10px; border-radius: 6px; background: var(--green-dark); color: white;
+      font-size: .72rem; font-weight: 700; white-space: nowrap; content: attr(data-tooltip);
+      opacity: 0; pointer-events: none; transform: translate(4px, -50%); transition: opacity .15s, transform .15s;
+    }
+    .pbix-button[data-tooltip]:hover::after, .pbix-button[data-tooltip]:focus-visible::after {
+      opacity: 1; transform: translate(0, -50%);
+    }
     .report-preview {
       margin: 0; overflow: hidden;
       border: 1px solid var(--line); border-radius: 12px;
@@ -543,6 +552,7 @@
       .layer-card p { min-height: 0; }
       .tech-grid { grid-template-columns: repeat(2, 1fr); }
       .pbix-download { align-items: flex-start; flex-direction: column; }
+      .pbix-button[data-tooltip]::after { right: auto; left: calc(100% + 10px); }
       .process-flow { gap: 22px; }
       .process-step { grid-template-columns: 1fr; gap: 20px; padding: 20px; }
       .process-step:not(:last-child)::after { left: 28px; }
@@ -1058,23 +1068,23 @@
         <div class="pbix-download">
           <p>
             <strong>Explorer le rapport dans Power BI Desktop</strong>
-            Téléchargez le fichier source du rapport (.pbix).
+            Le fichier source du rapport (.pbix) sera bientôt disponible au téléchargement.
           </p>
-          <a href="./assets/rugby_data_analytics.pbix" download="rugby_data_analytics.pbix">
+          <span class="pbix-button is-disabled" role="link" aria-disabled="true" tabindex="0"
+                data-tooltip="Bientôt disponible" aria-label="Télécharger le fichier PBIX, bientôt disponible">
             Télécharger le fichier PBIX <span aria-hidden="true">↓</span>
-          </a>
+          </span>
         </div>
 
         <p class="report-note">
-          Aperçu du rapport Power BI Rugby Data Analytics. Pour interagir avec les filtres et les graphiques,
-          téléchargez le fichier PBIX ci-dessus.
+          Aperçu du rapport Power BI Rugby Data Analytics.
         </p>
         <figure class="report-preview">
           <img
             src="./assets/powerbi-report-preview.gif"
-            alt="Aperçu animé de trois pages du rapport Power BI : vue d’ensemble, comparaison des joueurs et nuage de points."
-            width="1119"
-            height="632"
+            alt="Aperçu animé des quatre pages du rapport Power BI : vue d’ensemble, comparateur de joueurs, nuage de points et table de stats."
+            width="1120"
+            height="631"
             loading="lazy"
           >
         </figure>
