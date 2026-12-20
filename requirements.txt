@@ -3,6 +3,8 @@
 # dbt n'est volontairement PAS ici : ses dépendances entrent en conflit avec
 # ces contraintes. Voir requirements-dbt.txt (environnement séparé).
 
+azure-identity
+azure-storage-file-datalake
 beautifulsoup4
 msal
 pandas

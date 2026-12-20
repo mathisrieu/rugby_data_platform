@@ -2,6 +2,7 @@ import logging
 from pathlib import Path
 
 from src.config import load_config
+from src.utils.adls_sync import sync_gold_to_adls
 from src.utils.dbt_run import dbt_run
 from src.utils.logging import setup_logging
 
@@ -25,7 +26,7 @@ def run(ENV:str, competition:str, season:str) -> None :
     Path(config.GOLD_PATH / "player_stats").mkdir(parents=True, exist_ok=True)
 
 
-    dbt_model = "gold"
+    dbt_model = "dbt-competition-stats"  # le modèle seul, et non tout le dossier gold
     dbt_vars = {"competition": competition,
                 "season": season,
                 "SILVER_PATH": str(config.SILVER_PATH),
@@ -39,6 +40,9 @@ def run(ENV:str, competition:str, season:str) -> None :
     except Exception:
         logger.exception(f"dbt run function in error for competition : {competition} (season : {season})")
         raise
+
+    # publication du Gold sur ADLS (PROD uniquement)
+    sync_gold_to_adls(config, env, "player_stats")
 
 
     logger.info("**** Pipeline done ****")

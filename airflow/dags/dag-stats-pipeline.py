@@ -1,44 +1,14 @@
 
 from datetime import datetime
 
-import docker
 from airflow import DAG
+from airflow.datasets import Dataset
 from airflow.operators.python import PythonOperator
 from airflow.providers.docker.operators.docker import DockerOperator
 from airflow.utils.task_group import TaskGroup
-from docker.types import Mount
 
-
-# ---------------------------------------------------------------------
-# Configuration Docker
-# ---------------------------------------------------------------------
-
-IMAGE_NAME = "ghcr.io/mathisrieu/rugby-data-stats"
-IMAGE_TAG = "latest"
-IMAGE_REFERENCE = f"{IMAGE_NAME}:{IMAGE_TAG}"
-
-DOCKER_URL = "ssh://azureuser@172.16.0.5"
-
-DOCKER_KWARGS = dict(
-    image="{{ ti.xcom_pull(task_ids='prepare_docker_image') }}",
-    docker_url=DOCKER_URL,
-    auto_remove="success",
-    mount_tmp_dir=False,
-    mem_limit="800m",
-    pool="worker_pool",
-    force_pull=False,
-    mounts=[
-        Mount(
-            source="/media/projects/rugby_data_platform",
-            target="/app/data",
-            type="bind",
-        ),
-    ],
-    environment={
-        # Secrets éventuellement transmis via les Variables Airflow
-        # "DB_PASSWORD": "{{ var.value.DB_PASSWORD }}",
-    },
-)
+# configuration Docker, préparation de l'image et Dataset partagés avec dag-players-metadata.py
+from common_config import DOCKER_KWARGS, STATS_PIPELINE_DONE, prepare_docker_image
 
 
 # ---------------------------------------------------------------------
@@ -79,29 +49,6 @@ TASK_GROUPS = {
 
 
 # ---------------------------------------------------------------------
-# Préparation de l'image Docker sur VM-2
-# ---------------------------------------------------------------------
-
-def prepare_docker_image():
-    client = docker.DockerClient(base_url=DOCKER_URL,use_ssh_client=True,)
-
-    try:
-        client.images.pull(
-            IMAGE_NAME,
-            tag=IMAGE_TAG,
-        )
-
-        print(f"Image récupérée : {IMAGE_REFERENCE}")
-
-        # Retourne la référence complète.
-        # Airflow la stocke automatiquement dans XCom.
-        return IMAGE_REFERENCE
-
-    finally:
-        client.close()
-
-
-# ---------------------------------------------------------------------
 # Création des groupes de tâches
 # ---------------------------------------------------------------------
 
@@ -110,13 +57,16 @@ def create_task_group(
     steps: tuple[tuple[str, str], ...],
     competition: str,
     season: str,
+    final_outlets: list[Dataset] | None = None,
 ) -> TaskGroup:
 
     with TaskGroup(group_id=group_id) as task_group:
 
         previous_task = None
 
-        for task_id, module_path in steps:
+        for index, (task_id, module_path) in enumerate(steps):
+
+            is_last_step = index == len(steps) - 1
 
             task = DockerOperator(
                 task_id=task_id,
@@ -129,6 +79,7 @@ def create_task_group(
                     competition,
                     season,
                 ],
+                outlets=(final_outlets or []) if is_last_step else [],
                 **DOCKER_KWARGS,
             )
 
@@ -173,6 +124,8 @@ def create_competition_season_dag(
                 steps,
                 competition,
                 season,
+                # fin du pipeline stats : signale au DAG players_metadata qu'il peut démarrer
+                final_outlets=[STATS_PIPELINE_DONE] if group_id == "player_stats" else None,
             )
             for group_id, steps in TASK_GROUPS.items()
         }
