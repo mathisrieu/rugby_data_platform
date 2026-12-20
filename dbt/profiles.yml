@@ -8,3 +8,8 @@ test_dbt:
       extensions:
         - json
         - parquet
+      settings:
+        # Sans ce réglage, DuckDB garde l'ordre des lignes et tout en mémoire : le modèle stats (559 JSON,
+        # 1,2 Mo) dépassait la limite du conteneur worker (mem_limit 800m -> DuckDB 640 Mo, Out of Memory).
+        # L'ordre des lignes d'un Parquet Gold n'a pas d'importance (players_metadata trie explicitement).
+        preserve_insertion_order: false
