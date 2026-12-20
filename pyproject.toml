@@ -1,8 +1,9 @@
 [tool.pytest.ini_options]
 minversion = "8.0"
 testpaths = ["tests"]
-# Les DAGs importent aussi bien `player_stats...` que `src.players_per_match...`
-pythonpath = [".", "src"]
+# Les DAGs importent aussi bien `player_stats...` que `src.players_per_match...`,
+# ainsi que les modules partagés de airflow/dags (common_config), comme dans Airflow
+pythonpath = [".", "src", "airflow/dags"]
 addopts = "-ra --strict-markers"
 
 [tool.coverage.run]

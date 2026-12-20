@@ -6,7 +6,8 @@ from src.teams.bronze_to_silver.write_teams_rosters import write_teams_rosters_f
 from src.utils.logging import setup_logging
 
 
-def run(ENV : str) -> None :
+def run(ENV: str, competition: str | None = None, season: str | None = None) -> None :
+    # competition et season : passés par project_task, inutilisés (les effectifs ne dépendent que de l'équipe)
 
     # -------------- Load environment values ----------------------
     env = ENV if len(ENV) > 1 else "DEV"
@@ -21,6 +22,13 @@ def run(ENV : str) -> None :
 
     # generate the team rosters file
     write_teams_rosters_file(config.BRONZE_PATH, config.SILVER_PATH)
+
+    # La colonne team du Gold players_metadata vient des effectifs : on demande sa reconstruction,
+    # même sans nouveau joueur (voir src/players_metadata/silver_to_gold/run.py)
+    to_gold_flag = config.SILVER_PATH / "players_metadata" / "to_gold.flag"
+    to_gold_flag.parent.mkdir(parents=True, exist_ok=True)
+    to_gold_flag.touch()
+    logger.info(f"Flag de reconstruction du Gold players_metadata déposé : {to_gold_flag}")
 
 
 

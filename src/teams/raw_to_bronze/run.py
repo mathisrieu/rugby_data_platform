@@ -12,7 +12,8 @@ from src.teams.raw_to_bronze.scrap_team_roster import scrap_team_roster
 from src.utils.logging import setup_logging
 
 
-def run(ENV: str) -> None :
+def run(ENV: str, competition: str | None = None, season: str | None = None) -> None :
+    # competition et season : passés par project_task, inutilisés (les effectifs ne dépendent que de l'équipe)
 
     # -------------- Load environment values ----------------------
     env = ENV if len(ENV) > 1 else "DEV"

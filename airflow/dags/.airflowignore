@@ -1,0 +1,2 @@
+# Modules partagés importés par les DAGs : ils ne définissent aucun DAG, le scheduler ne doit pas les parser.
+common_config\.py

@@ -13,17 +13,11 @@ def write_teams_rosters_file(bronze_folder_root, silver_folder_root) -> None :
     # Création du dossier team s'il n'existe pas dans le dossier silver
     os.makedirs(f"{silver_folder_root}{team_folder}", exist_ok=True)
 
-    # Initialization of the team_rosters file
-    with open(f"{silver_folder_root}{team_folder}/teams_rosters.json","w",encoding="utf-8") as f:
-        f.write("[\n")
+    # Les effectifs sont construits en mémoire puis écrits en une fois : le dbt players_metadata lit ce fichier,
+    # qui ne doit jamais rester à moitié écrit (JSON invalide) si l'étape échoue en cours de route.
+    teams_rosters = []
 
-    counter = 0
-    nb_file = len(list(Path(f"{bronze_folder_root}{team_folder}").glob("*.html")))
-
-
-    for file in Path(f"{bronze_folder_root}{team_folder}").rglob("*.html"):
-
-        counter += 1  # noqa: SIM113
+    for file in sorted(Path(f"{bronze_folder_root}{team_folder}").glob("*.html")):
 
         team = file.name.replace(".html","")
 
@@ -52,19 +46,19 @@ def write_teams_rosters_file(bronze_folder_root, silver_folder_root) -> None :
             )
 
 
-        data = {
+        teams_rosters.append(
+            {
             "team":team,
             "players":player_list
-        }
+            }
+        )
 
-        with open(f"{silver_folder_root}{team_folder}/teams_rosters.json","a",encoding="utf-8") as f:
-            json.dump(data, f, indent=4, ensure_ascii=False)
-            if(counter < nb_file):
-                f.write(",\n")
+    if not teams_rosters:
+        raise RuntimeError(f"Aucun effectif trouvé dans {bronze_folder_root}{team_folder} : fichier Silver non réécrit")
 
-
-    with open(f"{silver_folder_root}{team_folder}/teams_rosters.json","a",encoding="utf-8") as f:
-        f.write("]\n")
+    with open(f"{silver_folder_root}{team_folder}/teams_rosters.json","w",encoding="utf-8") as f:
+        json.dump(teams_rosters, f, indent=4, ensure_ascii=False)
+        f.write("\n")
 
 
 
