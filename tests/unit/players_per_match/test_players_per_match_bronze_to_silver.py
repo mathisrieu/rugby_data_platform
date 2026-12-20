@@ -55,7 +55,7 @@ def test_run_processes_other_matches_then_fails(tmp_path, monkeypatch):
     ok_match = _bronze_match(bronze, "bordeaux-toulouse")
     ko_match = _bronze_match(bronze, "castres-vannes")
 
-    def fake_transform(match_folder, bronze_path, silver_path):
+    def fake_transform(match_folder, *args):
         if match_folder.name == "castres-vannes":
             raise ValueError("effectifs absents")
 
@@ -66,3 +66,53 @@ def test_run_processes_other_matches_then_fails(tmp_path, monkeypatch):
 
     assert not (ok_match / "to_do.flag").exists()  # traité
     assert (ko_match / "to_do.flag").exists()      # sera retraité au prochain passage
+
+
+def _roster(silver, teams):
+    (silver / "teams").mkdir(parents=True, exist_ok=True)
+    roster = [{"team": team, "players": [{
+        "player_name": "damian-penaud",
+        "player_url": "https://www.rugbypass.com/players/damian-penaud/",
+    }]} for team in teams]
+    (silver / "teams/teams_rosters.json").write_text(json.dumps(roster), encoding="utf-8")
+
+
+def _bronze_team_file(match_folder, team):
+    players = [{"name": "Damian PENAUD", "url": "https://www.allrugby.com/joueurs/damian-penaud-1234.html"}]
+    (match_folder / f"{team}.json").write_text(json.dumps(players), encoding="utf-8")
+
+
+def test_transform_uses_alias_to_find_rugbypass_team(tmp_path):
+    """AllRugby "paris" = RugbyPass "stade-francais" ; le fichier Silver garde le libellé AllRugby."""
+    bronze, silver = tmp_path / "bronze", tmp_path / "silver"
+    match_folder = _bronze_match(bronze, "bordeaux-paris")
+    _bronze_team_file(match_folder, "paris")
+    _roster(silver, ["bordeaux", "stade-francais"])
+
+    transform_players_per_match(match_folder, bronze, silver, {"paris": "stade-francais"})
+
+    silver_match = silver / SEASON_DIR / "bordeaux-paris"
+    assert (silver_match / "to_do.flag").is_file()
+    [player] = json.loads((silver_match / "paris.json").read_text(encoding="utf-8"))
+    assert player["rugbypass_player_url"] == "https://www.rugbypass.com/players/damian-penaud/"
+
+
+def test_transform_fails_before_writing_when_a_team_is_missing_from_rosters(tmp_path):
+    """Mode strict : une équipe inconnue fait échouer le match, sans rien écrire (pas même l'autre équipe)."""
+    bronze, silver = tmp_path / "bronze", tmp_path / "silver"
+    match_folder = _bronze_match(bronze, "bordeaux-paris")
+    _bronze_team_file(match_folder, "paris")
+    _roster(silver, ["bordeaux", "stade-francais"])
+
+    with pytest.raises(ValueError, match="'paris': 'paris'"):
+        transform_players_per_match(match_folder, bronze, silver, {})
+
+    assert not (silver / SEASON_DIR / "bordeaux-paris").exists()
+
+
+def test_transform_without_rosters_asks_to_run_teams_dag(tmp_path):
+    bronze, silver = tmp_path / "bronze", tmp_path / "silver"
+    match_folder = _bronze_match(bronze, "bordeaux-toulouse")
+
+    with pytest.raises(FileNotFoundError, match="DAG teams"):
+        transform_players_per_match(match_folder, bronze, silver)
