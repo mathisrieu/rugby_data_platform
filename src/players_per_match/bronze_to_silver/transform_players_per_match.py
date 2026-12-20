@@ -74,8 +74,6 @@ def transform_players_per_match(match_folder, BRONZE_PATH, SILVER_PATH) -> None:
 
     os.makedirs(match_folder_silver, exist_ok=True)
 
-    (Path(match_folder_silver) / "to_do.flag").touch()
-
     files = list(Path(match_folder_bronze).glob("*.json"))
 
 
@@ -136,5 +134,9 @@ def transform_players_per_match(match_folder, BRONZE_PATH, SILVER_PATH) -> None:
 
             with open (silver_filepath, "w", encoding="utf-8") as f:
                 json.dump(json_data, f, indent=4, ensure_ascii=False)
+
+
+    # Flag déposé en dernier : player_stats ne doit jamais voir un match à moitié transformé
+    (Path(match_folder_silver) / "to_do.flag").touch()
 
 

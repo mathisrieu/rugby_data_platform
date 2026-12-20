@@ -27,6 +27,8 @@ def run(ENV : str, competition:str, season:str) -> None:
     season_folder = config.BRONZE_PATH / Path(f"players_per_match/{competition}/saison-{season}")
 
 
+    failed_matches = []
+
     for match_folder in season_folder.rglob("*") :
 
         if match_folder.is_dir() and (match_folder / "to_do.flag").is_file():
@@ -39,9 +41,16 @@ def run(ENV : str, competition:str, season:str) -> None:
                 logger.info(f"bronze->silver OK for this match : {match_folder}")
 
             except Exception : # noqa: BLE001
-                logger.warning(f"Error during function 'transform_players_per_match' for this match {match_folder}")
+                # On continue avec les autres matchs, mais la tâche échouera à la fin :
+                # le flag Bronze est conservé pour que le match soit retraité au prochain passage.
+                logger.exception(f"Error during function 'transform_players_per_match' for this match {match_folder}")
+                failed_matches.append(match_folder.name)
 
 
+    if failed_matches:
+        raise RuntimeError(
+            f"{len(failed_matches)} match(s) en erreur pendant bronze_to_silver : {failed_matches}. Voir les logs."
+        )
 
     logger.info("**** Pipeline done ****")
 
