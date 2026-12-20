@@ -1,0 +1,4503 @@
+[
+ {
+  "competition": {
+   "rid": "102",
+   "oid": "203",
+   "ovid": "1002",
+   "name": "TOP 14",
+   "logo": "https://eu-cdn.rugbypass.com/images/competitions/logos/png/top-14.png?v=1762927429",
+   "logoCircle": "https://eu-cdn.rugbypass.com/images/competitions/logos/circle/top-14.png?v=1762927429",
+   "season": {
+    "season": 202601,
+    "years": {
+     "2026": 2026,
+     "2027": 2027
+    },
+    "label": "2026/27",
+    "completed": 0,
+    "standings": 1,
+    "started": 1,
+    "months": 0,
+    "games": 187
+   },
+   "stats": {
+    "success": 1,
+    "stats": {
+     "teamId": 4188,
+     "tryScored": 4,
+     "points": 20,
+     "appearances": 6,
+     "minutesPlayed": 331,
+     "minutesPlayedFirstHalf": 160,
+     "minutesPlayedSecondHalf": 171,
+     "penaltyConceded": 3,
+     "penaltyDefence": 2,
+     "penaltyOffence": 1,
+     "offsideAtKick": 1,
+     "collapsingMaul": 1,
+     "offside": 1,
+     "carries": 62,
+     "metresMade": 297,
+     "passes": 258,
+     "offload": 7,
+     "tryAssist": 3,
+     "defenderBeaten": 19,
+     "cleanBreak": 10,
+     "totalTurnovers": 6,
+     "crossedGainline": 36,
+     "failedGainline": 20,
+     "neutral": 6,
+     "badPass": 2,
+     "lostBallForced": 2,
+     "lostInRuckOrMaul": 1,
+     "accidentalOffside": 1,
+     "handlingError": 4,
+     "dominantContact": 4,
+     "errors": 6,
+     "postContactMetres": 33,
+     "breakAssist": 5,
+     "carryDistance": 342,
+     "initialBreak": 5,
+     "metresInContact": 33,
+     "tackle": 22,
+     "missedTackle": 4,
+     "turnoverWon": 2,
+     "tackleTurnoverWon": 1,
+     "totalAttemptedTackles": 36,
+     "totalSuccessfulTackles": 22,
+     "totalUnsuccessfulTackles": 14,
+     "jackalTurnoverWon": 1,
+     "outOfGame": 3,
+     "backInGame": 12,
+     "contestedBreakdown": 3,
+     "trapped": 3,
+     "upperBodyTackles": 26,
+     "lowerBodyTackles": 9,
+     "percentTackleMade": 61.11,
+     "percentLowerBodyTackles": 25.71,
+     "percentUpperBodyTackles": 74.29,
+     "wonClean": 1,
+     "lineoutsWonOwnThrow": 1,
+     "lineoutThrowsWon": 1,
+     "kicksInPlay": 54,
+     "retainedKick": 9,
+     "tryKick": 1,
+     "territorial": 26,
+     "kickBox": 40,
+     "contestable": 18,
+     "attackingKicks": 28,
+     "kickBounced": 13,
+     "kickChargedDown": 1,
+     "kickMetres": 1528,
+     "allKickMetres": 1528,
+     "restartCatch": 2,
+     "restartCatchSuccess": 2,
+     "tapBack": 2,
+     "tapBackSuccess": 2,
+     "aerialContest": 2,
+     "aerialContestWon": 2,
+     "percentAerialContestWon": 100
+    },
+    "topPlayerStats": {
+     "penaltyGoal": {
+      "id": 179356,
+      "value": 6
+     },
+     "goalAttempts": {
+      "id": 100043,
+      "value": 21
+     },
+     "successfulGoals": {
+      "id": 262095,
+      "value": 19
+     },
+     "points": {
+      "id": 262095,
+      "value": 43
+     },
+     "percentGoals": {
+      "id": 128851,
+      "value": 100
+     },
+     "appearances": {
+      "id": 138386,
+      "value": 11
+     },
+     "minutesPlayed": {
+      "id": 233130,
+      "value": 705
+     },
+     "minutesPlayedFirstHalf": {
+      "id": 233130,
+      "value": 400
+     },
+     "minutesPlayedSecondHalf": {
+      "id": 233130,
+      "value": 305
+     },
+     "penaltyConceded": {
+      "id": 237823,
+      "value": 5
+     },
+     "penaltyDefence": {
+      "id": 141676,
+      "value": 4
+     },
+     "offside": {
+      "id": 237823,
+      "value": 3
+     },
+     "carries": {
+      "id": 233130,
+      "value": 83
+     },
+     "metresMade": {
+      "id": 137493,
+      "value": 297
+     },
+     "passes": {
+      "id": 237823,
+      "value": 578
+     },
+     "offload": {
+      "id": 233130,
+      "value": 8
+     },
+     "tryAssist": {
+      "id": 237823,
+      "value": 6
+     },
+     "defenderBeaten": {
+      "id": 100512,
+      "value": 24
+     },
+     "cleanBreak": {
+      "id": 237823,
+      "value": 11
+     },
+     "totalTurnovers": {
+      "id": 158114,
+      "value": 17
+     },
+     "crossedGainline": {
+      "id": 158114,
+      "value": 44
+     },
+     "failedGainline": {
+      "id": 233130,
+      "value": 27
+     },
+     "neutral": {
+      "id": 233130,
+      "value": 16
+     },
+     "badPass": {
+      "id": 137493,
+      "value": 2
+     },
+     "lostBallForced": {
+      "id": 128851,
+      "value": 2
+     },
+     "droppedBallUnforced": {
+      "id": 100043,
+      "value": 5
+     },
+     "otherError": {
+      "id": 184178,
+      "value": 2
+     },
+     "handlingError": {
+      "id": 138386,
+      "value": 7
+     },
+     "dominantContact": {
+      "id": 233130,
+      "value": 10
+     },
+     "errors": {
+      "id": 158114,
+      "value": 17
+     },
+     "postContactMetres": {
+      "id": 233130,
+      "value": 53
+     },
+     "breakAssist": {
+      "id": 100043,
+      "value": 9
+     },
+     "carryDistance": {
+      "id": 237823,
+      "value": 371
+     },
+     "initialBreak": {
+      "id": 100512,
+      "value": 8
+     },
+     "metresInContact": {
+      "id": 233130,
+      "value": 53
+     },
+     "kickError": {
+      "id": 158114,
+      "value": 7
+     },
+     "kicksInPlay": {
+      "id": 158114,
+      "value": 120
+     },
+     "retainedKick": {
+      "id": 237823,
+      "value": 18
+     },
+     "fiftyTwentyTwoKick": {
+      "id": 100043,
+      "value": 4
+     },
+     "territorial": {
+      "id": 233130,
+      "value": 62
+     },
+     "kickBox": {
+      "id": 158114,
+      "value": 106
+     },
+     "contestable": {
+      "id": 158114,
+      "value": 42
+     },
+     "attackingKicks": {
+      "id": 158114,
+      "value": 61
+     },
+     "kickBounced": {
+      "id": 237823,
+      "value": 24
+     },
+     "kickChargedDown": {
+      "id": 158114,
+      "value": 7
+     },
+     "kickMetres": {
+      "id": 100043,
+      "value": 2950
+     },
+     "allKickMetres": {
+      "id": 100043,
+      "value": 3061
+     },
+     "tackle": {
+      "id": 116177,
+      "value": 80
+     },
+     "missedTackle": {
+      "id": 257510,
+      "value": 17
+     },
+     "turnoverWon": {
+      "id": 128851,
+      "value": 5
+     },
+     "dominantTackleContact": {
+      "id": 209339,
+      "value": 4
+     },
+     "totalAttemptedTackles": {
+      "id": 116177,
+      "value": 107
+     },
+     "totalSuccessfulTackles": {
+      "id": 116177,
+      "value": 80
+     },
+     "totalUnsuccessfulTackles": {
+      "id": 116177,
+      "value": 27
+     },
+     "jackalPenaltyWon": {
+      "id": 158114,
+      "value": 2
+     },
+     "jackalTurnoverWon": {
+      "id": 128851,
+      "value": 2
+     },
+     "outOfGame": {
+      "id": 138386,
+      "value": 19
+     },
+     "backInGame": {
+      "id": 116177,
+      "value": 55
+     },
+     "contestedBreakdown": {
+      "id": 158114,
+      "value": 20
+     },
+     "trapped": {
+      "id": 158114,
+      "value": 20
+     },
+     "upperBodyTackles": {
+      "id": 138386,
+      "value": 88
+     },
+     "lowerBodyTackles": {
+      "id": 233130,
+      "value": 46
+     },
+     "percentTackleMade": {
+      "id": 250077,
+      "value": 89.47
+     },
+     "percentLowerBodyTackles": {
+      "id": 164568,
+      "value": 75
+     },
+     "percentUpperBodyTackles": {
+      "id": 138386,
+      "value": 89.8
+     },
+     "restartCatch": {
+      "id": 233130,
+      "value": 7
+     },
+     "restartCatchSuccess": {
+      "id": 109697,
+      "value": 7
+     },
+     "carriedInTouch": {
+      "id": 237823,
+      "value": 3
+     },
+     "lostInRuckOrMaul": {
+      "id": 233130,
+      "value": 3
+     },
+     "interception": {
+      "id": 254580,
+      "value": 1
+     },
+     "tryScored": {
+      "id": 137493,
+      "value": 4
+     },
+     "yellowCard": {
+      "id": 116177,
+      "value": 1
+     },
+     "penaltyOffence": {
+      "id": 254017,
+      "value": 3
+     },
+     "dissent": {
+      "id": 116177,
+      "value": 1
+     },
+     "foulPlay": {
+      "id": 116177,
+      "value": 1
+     },
+     "sinBinEnd": {
+      "id": 116177,
+      "value": 1
+     },
+     "tackleTurnoverWon": {
+      "id": 100512,
+      "value": 3
+     },
+     "lineoutsWonOwnThrow": {
+      "id": 110169,
+      "value": 2
+     },
+     "attackingCatch": {
+      "id": 184178,
+      "value": 2
+     },
+     "attackingCatchSuccess": {
+      "id": 116177,
+      "value": 1
+     },
+     "defensiveCatch": {
+      "id": 100043,
+      "value": 9
+     },
+     "defensiveCatchSuccess": {
+      "id": 138386,
+      "value": 4
+     },
+     "duelDefence": {
+      "id": 237823,
+      "value": 6
+     },
+     "duelDefenceSuccess": {
+      "id": 237823,
+      "value": 2
+     },
+     "aerialContest": {
+      "id": 237823,
+      "value": 7
+     },
+     "aerialContestWon": {
+      "id": 141676,
+      "value": 3
+     },
+     "percentAerialContestWon": {
+      "id": 116177,
+      "value": 100
+     },
+     "deliberateKnockOn": {
+      "id": 133837,
+      "value": 1
+     },
+     "tapBack": {
+      "id": 138386,
+      "value": 3
+     },
+     "tapBackSuccess": {
+      "id": 138386,
+      "value": 3
+     },
+     "tryKick": {
+      "id": 110169,
+      "value": 1
+     },
+     "penaltyKickMetres": {
+      "id": 262095,
+      "value": 784
+     },
+     "counterRuck": {
+      "id": 110169,
+      "value": 2
+     },
+     "notRollingAway": {
+      "id": 141676,
+      "value": 1
+     },
+     "scrumOffence": {
+      "id": 237823,
+      "value": 3
+     },
+     "freeKick": {
+      "id": 237823,
+      "value": 3
+     },
+     "missedConversion": {
+      "id": 100043,
+      "value": 5
+     },
+     "missedPenaltyGoal": {
+      "id": 100043,
+      "value": 2
+     },
+     "missedGoals": {
+      "id": 100043,
+      "value": 7
+     },
+     "wonClean": {
+      "id": 253370,
+      "value": 1
+     },
+     "lineoutThrowsWon": {
+      "id": 257510,
+      "value": 2
+     },
+     "notReleasing": {
+      "id": 233130,
+      "value": 2
+     },
+     "dissentAdvance": {
+      "id": 138386,
+      "value": 1
+     },
+     "attemptedInterception": {
+      "id": 138386,
+      "value": 1
+     },
+     "lostClean": {
+      "id": 138386,
+      "value": 1
+     },
+     "lineoutThrowsLost": {
+      "id": 109697,
+      "value": 2
+     },
+     "throwFront": {
+      "id": 109697,
+      "value": 2
+     },
+     "carriedOver": {
+      "id": 188057,
+      "value": 1
+     },
+     "offFeetAtRuck": {
+      "id": 237823,
+      "value": 1
+     },
+     "offsideAtKick": {
+      "id": 182133,
+      "value": 1
+     },
+     "forwardPass": {
+      "id": 184178,
+      "value": 1
+     },
+     "collapsingMaul": {
+      "id": 137493,
+      "value": 1
+     },
+     "accidentalOffside": {
+      "id": 137493,
+      "value": 1
+     },
+     "obstruction": {
+      "id": 254532,
+      "value": 1
+     },
+     "conversion": {
+      "id": 262095,
+      "value": 14
+     },
+     "lostHandlingError": {
+      "id": 109697,
+      "value": 1
+     },
+     "throwBack": {
+      "id": 109697,
+      "value": 1
+     },
+     "wonOther": {
+      "id": 257510,
+      "value": 1
+     },
+     "throwMiddle": {
+      "id": 257510,
+      "value": 1
+     },
+     "restartOppCollection": {
+      "id": 262095,
+      "value": 31
+     },
+     "totalRestarts": {
+      "id": 262095,
+      "value": 33
+     },
+     "restart50m": {
+      "id": 262095,
+      "value": 29
+     },
+     "restartOwnError": {
+      "id": 179356,
+      "value": 1
+     },
+     "restart22m": {
+      "id": 262095,
+      "value": 2
+     },
+     "restartRetained": {
+      "id": 262095,
+      "value": 1
+     },
+     "restartOppError": {
+      "id": 262095,
+      "value": 1
+     },
+     "restartsRetained": {
+      "id": 262095,
+      "value": 2
+     },
+     "restartGoalLine": {
+      "id": 262095,
+      "value": 2
+     },
+     "percentRestartsRetained": {
+      "id": 262095,
+      "value": 6.06
+     }
+    }
+   },
+   "epoch": 1797710400
+  },
+  "main": {
+   "totalMinsPlayed": 331,
+   "main": [
+    {
+     "value": 258,
+     "title": "Successful Passes"
+    },
+    {
+     "value": "99%",
+     "title": "Pass Accuracy"
+    },
+    {
+     "value": 22,
+     "title": "Tackles Completed"
+    },
+    {
+     "value": 62,
+     "title": "Carries"
+    },
+    {
+     "value": 4,
+     "title": "Tries"
+    },
+    {
+     "value": 3,
+     "title": "Try Assists"
+    }
+   ],
+   "profile": [
+    {
+     "value": "45%",
+     "title": "Successful Passes",
+     "type": 1,
+     "key": "passes",
+     "raw": 258,
+     "top": 578,
+     "color": "#f1b841"
+    },
+    {
+     "value": "100%",
+     "title": "Pass Accuracy",
+     "type": 1,
+     "key": "pass_accuracy",
+     "raw": "99%",
+     "top": 0,
+     "color": "#479d6c"
+    },
+    {
+     "value": "28%",
+     "title": "Tackles Completed",
+     "type": 1,
+     "key": "totalSuccessfulTackles",
+     "raw": 22,
+     "top": 80,
+     "color": "#e28638"
+    },
+    {
+     "value": "75%",
+     "title": "Carries",
+     "type": 1,
+     "key": "carries",
+     "raw": 62,
+     "top": 83,
+     "color": "#8eb34a"
+    },
+    {
+     "value": "100%",
+     "title": "Tries",
+     "type": 1,
+     "key": "tryScored",
+     "raw": 4,
+     "top": 4,
+     "color": "#479d6c"
+    },
+    {
+     "value": "50%",
+     "title": "Try Assists",
+     "type": 1,
+     "key": "tryAssist",
+     "raw": 3,
+     "top": 6,
+     "color": "#f6c745"
+    }
+   ]
+  },
+  "group": {
+   "groups": [
+    {
+     "title": "Attack",
+     "stats": [
+      {
+       "title": "Points",
+       "value": {
+        "value": 20,
+        "title": "Points"
+       },
+       "overall": {
+        "value": "47%",
+        "title": "Points",
+        "type": 1,
+        "key": "points",
+        "raw": 20,
+        "top": 43,
+        "color": "#f2be43"
+       }
+      },
+      {
+       "title": "Tries",
+       "value": {
+        "value": 4,
+        "title": "Tries"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Tries",
+        "type": 1,
+        "key": "tryScored",
+        "raw": 4,
+        "top": 4,
+        "color": "#479d6c"
+       }
+      },
+      {
+       "title": "Line Breaks",
+       "value": {
+        "value": 10,
+        "title": "Line Breaks"
+       },
+       "overall": {
+        "value": "91%",
+        "title": "Line Breaks",
+        "type": 1,
+        "key": "cleanBreak",
+        "raw": 10,
+        "top": 11,
+        "color": "#56a45e"
+       }
+      },
+      {
+       "title": "Carries",
+       "value": {
+        "value": 62,
+        "title": "Carries"
+       },
+       "overall": {
+        "value": "75%",
+        "title": "Carries",
+        "type": 1,
+        "key": "carries",
+        "raw": 62,
+        "top": 83,
+        "color": "#8eb34a"
+       }
+      },
+      {
+       "title": "Carries Per Minute",
+       "value": {
+        "value": 0.19,
+        "title": "Carries Per Minute"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Carries Per Minute",
+        "type": 1,
+        "key": "carries",
+        "raw": 0,
+        "top": 83,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Metres Carried",
+       "value": {
+        "value": 297,
+        "title": "Metres Carried"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Metres Carried",
+        "type": 1,
+        "key": "metresMade",
+        "raw": 297,
+        "top": 297,
+        "color": "#479d6c"
+       }
+      },
+      {
+       "title": "Turnovers Won",
+       "value": {
+        "value": 2,
+        "title": "Turnovers Won"
+       },
+       "overall": {
+        "value": "40%",
+        "title": "Turnovers Won",
+        "type": 1,
+        "key": "turnoverWon",
+        "raw": 2,
+        "top": 5,
+        "color": "#eca93d"
+       }
+      },
+      {
+       "title": "Defenders Beaten",
+       "value": {
+        "value": 19,
+        "title": "Defenders Beaten"
+       },
+       "overall": {
+        "value": "79%",
+        "title": "Defenders Beaten",
+        "type": 1,
+        "key": "defenderBeaten",
+        "raw": 19,
+        "top": 24,
+        "color": "#7eae4e"
+       }
+      },
+      {
+       "title": "Post Contact Metres",
+       "value": {
+        "value": 33,
+        "title": "Post Contact Metres"
+       },
+       "overall": {
+        "value": "62%",
+        "title": "Post Contact Metres",
+        "type": 1,
+        "key": "postContactMetres",
+        "raw": 33,
+        "top": 53,
+        "color": "#c5bf44"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Defence",
+     "stats": [
+      {
+       "title": "Tackles Made",
+       "value": {
+        "value": 36,
+        "title": "Tackles Made"
+       },
+       "overall": {
+        "value": "34%",
+        "title": "Tackles Made",
+        "type": 1,
+        "key": "totalAttemptedTackles",
+        "raw": 36,
+        "top": 107,
+        "color": "#e7983b"
+       }
+      },
+      {
+       "title": "Tackles Completed",
+       "value": {
+        "value": 22,
+        "title": "Tackles Completed"
+       },
+       "overall": {
+        "value": "28%",
+        "title": "Tackles Completed",
+        "type": 1,
+        "key": "totalSuccessfulTackles",
+        "raw": 22,
+        "top": 80,
+        "color": "#e28638"
+       }
+      },
+      {
+       "title": "Dominant Tackles",
+       "value": {
+        "value": 0,
+        "title": "Dominant Tackles"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Dominant Tackles",
+        "type": 1,
+        "key": "dominantTackleContact",
+        "raw": 0,
+        "top": 4,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Tackles Per Minute",
+       "value": {
+        "value": 0.07,
+        "title": "Tackles Per Minute"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Tackles Per Minute",
+        "type": 1,
+        "key": "tackle",
+        "raw": 0,
+        "top": 80,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Turnovers Won",
+       "value": {
+        "value": 2,
+        "title": "Turnovers Won"
+       },
+       "overall": {
+        "value": "40%",
+        "title": "Turnovers Won",
+        "type": 1,
+        "key": "turnoverWon",
+        "raw": 2,
+        "top": 5,
+        "color": "#eca93d"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Passing",
+     "stats": [
+      {
+       "title": "Try Assists",
+       "value": {
+        "value": 3,
+        "title": "Try Assists"
+       },
+       "overall": {
+        "value": "50%",
+        "title": "Try Assists",
+        "type": 1,
+        "key": "tryAssist",
+        "raw": 3,
+        "top": 6,
+        "color": "#f6c745"
+       }
+      },
+      {
+       "title": "Successful Passes",
+       "value": {
+        "value": 258,
+        "title": "Successful Passes"
+       },
+       "overall": {
+        "value": "45%",
+        "title": "Successful Passes",
+        "type": 1,
+        "key": "passes",
+        "raw": 258,
+        "top": 578,
+        "color": "#f1b841"
+       }
+      },
+      {
+       "title": "Bad Passes",
+       "value": {
+        "value": 2,
+        "title": "Bad Passes"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Bad Passes",
+        "type": 1,
+        "key": "badPass",
+        "raw": 2,
+        "top": 2,
+        "color": "#479d6c"
+       }
+      },
+      {
+       "title": "Pass Accuracy",
+       "value": {
+        "value": "99%",
+        "title": "Pass Accuracy"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Pass Accuracy",
+        "type": 1,
+        "key": "pass_accuracy",
+        "raw": "99%",
+        "top": 0,
+        "color": "#479d6c"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Kicking",
+     "stats": [
+      {
+       "title": "Successful Penalties",
+       "value": {
+        "value": 0,
+        "title": "Successful Penalties"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Successful Penalties",
+        "type": 1,
+        "key": "penaltyGoal",
+        "raw": 0,
+        "top": 6,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Successful Conversions",
+       "value": {
+        "value": 0,
+        "title": "Successful Conversions"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Successful Conversions",
+        "type": 1,
+        "key": "conversion",
+        "raw": 0,
+        "top": 14,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Kicks in Play",
+       "value": {
+        "value": 54,
+        "title": "Kicks in Play"
+       },
+       "overall": {
+        "value": "45%",
+        "title": "Kicks in Play",
+        "type": 1,
+        "key": "kicksInPlay",
+        "raw": 54,
+        "top": 120,
+        "color": "#f1b841"
+       }
+      },
+      {
+       "title": "Drop Goals",
+       "value": {
+        "value": 0,
+        "title": "Drop Goals"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Drop Goals",
+        "type": 1,
+        "key": "dropGoal",
+        "raw": 0,
+        "top": 0,
+        "color": "#ce3d3b"
+       }
+      },
+      {
+       "title": "Goals Converted",
+       "value": {
+        "value": 0,
+        "title": "Goals Converted"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Goals Converted",
+        "type": 1,
+        "key": "successfulGoals",
+        "raw": 0,
+        "top": 19,
+        "color": "#cf403a"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Discipline",
+     "stats": [
+      {
+       "title": "Penalties Conceded",
+       "value": {
+        "value": 3,
+        "title": "Penalties Conceded"
+       },
+       "overall": {
+        "value": "60%",
+        "title": "Penalties Conceded",
+        "type": 1,
+        "key": "penaltyConceded",
+        "raw": 3,
+        "top": 5,
+        "color": "#cec143"
+       }
+      },
+      {
+       "title": "Yellow Cards",
+       "value": {
+        "value": 0,
+        "title": "Yellow Cards"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Yellow Cards",
+        "type": 1,
+        "key": "yellowCard",
+        "raw": 0,
+        "top": 1,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Red Cards",
+       "value": {
+        "value": 0,
+        "title": "Red Cards"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Red Cards",
+        "type": 1,
+        "key": "redCard",
+        "raw": 0,
+        "top": 0,
+        "color": "#ce3d3b"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "competition": {
+   "rid": "110",
+   "oid": "242",
+   "ovid": "1008",
+   "name": "Investec Champions Cup",
+   "logo": "https://eu-cdn.rugbypass.com/images/competitions/logos/png/european-champions-cup.png?v=1762927429",
+   "logoCircle": "https://eu-cdn.rugbypass.com/images/competitions/logos/circle/european-champions-cup.png?v=1762927428",
+   "season": {
+    "season": 202601,
+    "years": {
+     "2026": 2026,
+     "2027": 2027
+    },
+    "label": "2026/27",
+    "completed": 0,
+    "standings": 1,
+    "started": 1,
+    "months": 0,
+    "games": 63
+   },
+   "stats": {
+    "success": 1,
+    "stats": {
+     "teamId": 4188,
+     "tryScored": 1,
+     "points": 5,
+     "appearances": 2,
+     "minutesPlayed": 153,
+     "minutesPlayedFirstHalf": 80,
+     "minutesPlayedSecondHalf": 73,
+     "penaltyConceded": 1,
+     "penaltyDefence": 1,
+     "foulPlay": 1,
+     "carries": 16,
+     "metresMade": 61,
+     "passes": 104,
+     "offload": 3,
+     "tryAssist": 3,
+     "defenderBeaten": 7,
+     "cleanBreak": 2,
+     "totalTurnovers": 3,
+     "crossedGainline": 8,
+     "failedGainline": 4,
+     "neutral": 4,
+     "droppedBallUnforced": 1,
+     "handlingError": 1,
+     "errors": 3,
+     "postContactMetres": 2,
+     "breakAssist": 6,
+     "carryDistance": 80,
+     "metresInContact": 2,
+     "kickError": 2,
+     "kicksInPlay": 25,
+     "retainedKick": 5,
+     "territorial": 12,
+     "kickBox": 17,
+     "contestable": 7,
+     "attackingKicks": 13,
+     "kickBounced": 5,
+     "kickChargedDown": 2,
+     "kickMetres": 656,
+     "allKickMetres": 656,
+     "tackle": 13,
+     "missedTackle": 5,
+     "turnoverWon": 2,
+     "tackleTurnoverWon": 2,
+     "dominantTackleContact": 2,
+     "totalAttemptedTackles": 22,
+     "totalSuccessfulTackles": 13,
+     "totalUnsuccessfulTackles": 9,
+     "outOfGame": 2,
+     "backInGame": 9,
+     "upperBodyTackles": 13,
+     "lowerBodyTackles": 7,
+     "percentTackleMade": 59.09,
+     "percentLowerBodyTackles": 35,
+     "percentUpperBodyTackles": 65,
+     "defensiveCatch": 2,
+     "defensiveCatchSuccess": 2,
+     "restartCatch": 1,
+     "restartCatchSuccess": 1
+    },
+    "topPlayerStats": {
+     "tryScored": {
+      "id": 195298,
+      "value": 2
+     },
+     "points": {
+      "id": 100043,
+      "value": 17
+     },
+     "appearances": {
+      "id": 254580,
+      "value": 2
+     },
+     "minutesPlayed": {
+      "id": 105642,
+      "value": 160
+     },
+     "minutesPlayedSecondHalf": {
+      "id": 105642,
+      "value": 80
+     },
+     "carries": {
+      "id": 239345,
+      "value": 19
+     },
+     "metresMade": {
+      "id": 110891,
+      "value": 91
+     },
+     "passes": {
+      "id": 224905,
+      "value": 188
+     },
+     "offload": {
+      "id": 254902,
+      "value": 6
+     },
+     "tryAssist": {
+      "id": 133163,
+      "value": 3
+     },
+     "crossedGainline": {
+      "id": 239345,
+      "value": 13
+     },
+     "failedGainline": {
+      "id": 224905,
+      "value": 7
+     },
+     "neutral": {
+      "id": 137493,
+      "value": 4
+     },
+     "dominantContact": {
+      "id": 244717,
+      "value": 4
+     },
+     "postContactMetres": {
+      "id": 195298,
+      "value": 15
+     },
+     "breakAssist": {
+      "id": 137493,
+      "value": 6
+     },
+     "carryDistance": {
+      "id": 195298,
+      "value": 130
+     },
+     "metresInContact": {
+      "id": 195298,
+      "value": 15
+     },
+     "tackle": {
+      "id": 110891,
+      "value": 17
+     },
+     "dominantTackleContact": {
+      "id": 137493,
+      "value": 2
+     },
+     "totalAttemptedTackles": {
+      "id": 110891,
+      "value": 26
+     },
+     "totalSuccessfulTackles": {
+      "id": 110891,
+      "value": 17
+     },
+     "totalUnsuccessfulTackles": {
+      "id": 254902,
+      "value": 10
+     },
+     "backInGame": {
+      "id": 254902,
+      "value": 11
+     },
+     "trapped": {
+      "id": 128851,
+      "value": 5
+     },
+     "upperBodyTackles": {
+      "id": 110891,
+      "value": 22
+     },
+     "percentTackleMade": {
+      "id": 247661,
+      "value": 100
+     },
+     "percentUpperBodyTackles": {
+      "id": 128851,
+      "value": 100
+     },
+     "kicksInPlay": {
+      "id": 100043,
+      "value": 37
+     },
+     "retainedKick": {
+      "id": 126014,
+      "value": 7
+     },
+     "territorial": {
+      "id": 100043,
+      "value": 20
+     },
+     "kickBox": {
+      "id": 170190,
+      "value": 22
+     },
+     "contestable": {
+      "id": 111662,
+      "value": 11
+     },
+     "attackingKicks": {
+      "id": 111662,
+      "value": 18
+     },
+     "kickBounced": {
+      "id": 111662,
+      "value": 8
+     },
+     "kickMetres": {
+      "id": 100043,
+      "value": 1320
+     },
+     "allKickMetres": {
+      "id": 100043,
+      "value": 1441
+     },
+     "defensiveCatch": {
+      "id": 195298,
+      "value": 4
+     },
+     "defensiveCatchSuccess": {
+      "id": 239345,
+      "value": 3
+     },
+     "restartCatch": {
+      "id": 109697,
+      "value": 3
+     },
+     "restartCatchSuccess": {
+      "id": 109697,
+      "value": 3
+     },
+     "minutesPlayedFirstHalf": {
+      "id": 110891,
+      "value": 80
+     },
+     "defenderBeaten": {
+      "id": 195298,
+      "value": 7
+     },
+     "cleanBreak": {
+      "id": 195298,
+      "value": 4
+     },
+     "missedTackle": {
+      "id": 105642,
+      "value": 7
+     },
+     "outOfGame": {
+      "id": 110891,
+      "value": 7
+     },
+     "lowerBodyTackles": {
+      "id": 254902,
+      "value": 11
+     },
+     "percentLowerBodyTackles": {
+      "id": 247661,
+      "value": 100
+     },
+     "totalTurnovers": {
+      "id": 244717,
+      "value": 4
+     },
+     "errors": {
+      "id": 244717,
+      "value": 4
+     },
+     "initialBreak": {
+      "id": 195298,
+      "value": 4
+     },
+     "kickError": {
+      "id": 110891,
+      "value": 3
+     },
+     "kickChargedDown": {
+      "id": 110891,
+      "value": 2
+     },
+     "contestedBreakdown": {
+      "id": 105642,
+      "value": 3
+     },
+     "turnoverWon": {
+      "id": 170190,
+      "value": 2
+     },
+     "lineoutsWonOwnThrow": {
+      "id": 170190,
+      "value": 1
+     },
+     "tapBack": {
+      "id": 170190,
+      "value": 1
+     },
+     "tapBackSuccess": {
+      "id": 170190,
+      "value": 1
+     },
+     "aerialContest": {
+      "id": 195298,
+      "value": 2
+     },
+     "aerialContestWon": {
+      "id": 170190,
+      "value": 1
+     },
+     "percentAerialContestWon": {
+      "id": 170190,
+      "value": 100
+     },
+     "droppedBallUnforced": {
+      "id": 251983,
+      "value": 3
+     },
+     "handlingError": {
+      "id": 251983,
+      "value": 3
+     },
+     "penaltyKickMetres": {
+      "id": 105642,
+      "value": 147
+     },
+     "badPass": {
+      "id": 133163,
+      "value": 1
+     },
+     "lostBallForced": {
+      "id": 221996,
+      "value": 1
+     },
+     "tackleTurnoverWon": {
+      "id": 137493,
+      "value": 2
+     },
+     "penaltyConceded": {
+      "id": 224905,
+      "value": 2
+     },
+     "penaltyOffence": {
+      "id": 212775,
+      "value": 1
+     },
+     "notReleasing": {
+      "id": 212775,
+      "value": 1
+     },
+     "duelDefence": {
+      "id": 195298,
+      "value": 2
+     },
+     "conversion": {
+      "id": 224905,
+      "value": 7
+     },
+     "missedConversion": {
+      "id": 224905,
+      "value": 4
+     },
+     "goalAttempts": {
+      "id": 224905,
+      "value": 11
+     },
+     "missedGoals": {
+      "id": 224905,
+      "value": 4
+     },
+     "successfulGoals": {
+      "id": 100043,
+      "value": 8
+     },
+     "percentGoals": {
+      "id": 191534,
+      "value": 100
+     },
+     "penaltyDefence": {
+      "id": 224905,
+      "value": 2
+     },
+     "notRollingAway": {
+      "id": 224905,
+      "value": 1
+     },
+     "obstruction": {
+      "id": 224905,
+      "value": 1
+     },
+     "forwardPass": {
+      "id": 224905,
+      "value": 1
+     },
+     "lostInRuckOrMaul": {
+      "id": 153616,
+      "value": 2
+     },
+     "5SecondRule": {
+      "id": 224905,
+      "value": 1
+     },
+     "interception": {
+      "id": 224905,
+      "value": 1
+     },
+     "attackingCatch": {
+      "id": 224905,
+      "value": 1
+     },
+     "attackingCatchSuccess": {
+      "id": 224905,
+      "value": 1
+     },
+     "accidentalKnockOn": {
+      "id": 239345,
+      "value": 1
+     },
+     "jackalPenaltyWon": {
+      "id": 120396,
+      "value": 1
+     },
+     "yellowCard": {
+      "id": 100557,
+      "value": 1
+     },
+     "collapsingMaul": {
+      "id": 100557,
+      "value": 1
+     },
+     "sinBinEnd": {
+      "id": 100557,
+      "value": 1
+     },
+     "foulPlay": {
+      "id": 137493,
+      "value": 1
+     },
+     "fiftyTwentyTwoKick": {
+      "id": 105642,
+      "value": 1
+     },
+     "tryKick": {
+      "id": 105642,
+      "value": 1
+     },
+     "restartOppCollection": {
+      "id": 100043,
+      "value": 7
+     },
+     "totalRestarts": {
+      "id": 100043,
+      "value": 7
+     },
+     "restartGoalLine": {
+      "id": 105642,
+      "value": 1
+     },
+     "offside": {
+      "id": 202470,
+      "value": 1
+     },
+     "handsInRuck": {
+      "id": 237324,
+      "value": 1
+     },
+     "offFeetAtRuck": {
+      "id": 210010,
+      "value": 1
+     },
+     "wrongSideAtMaul": {
+      "id": 191534,
+      "value": 1
+     },
+     "scrumOffence": {
+      "id": 244717,
+      "value": 1
+     },
+     "freeKick": {
+      "id": 244717,
+      "value": 1
+     },
+     "penaltyGoal": {
+      "id": 109697,
+      "value": 1
+     },
+     "wonClean": {
+      "id": 257510,
+      "value": 2
+     },
+     "lineoutWonPenalty": {
+      "id": 257510,
+      "value": 1
+     },
+     "lineoutThrowsWon": {
+      "id": 257510,
+      "value": 3
+     },
+     "throwFront": {
+      "id": 257510,
+      "value": 1
+     },
+     "throwMiddle": {
+      "id": 257510,
+      "value": 1
+     },
+     "restart50m": {
+      "id": 100043,
+      "value": 6
+     },
+     "carriedInTouch": {
+      "id": 250077,
+      "value": 1
+     }
+    }
+   },
+   "epoch": 1797183000
+  },
+  "main": {
+   "totalMinsPlayed": 153,
+   "main": [
+    {
+     "value": 104,
+     "title": "Successful Passes"
+    },
+    {
+     "value": "100%",
+     "title": "Pass Accuracy"
+    },
+    {
+     "value": 13,
+     "title": "Tackles Completed"
+    },
+    {
+     "value": 16,
+     "title": "Carries"
+    },
+    {
+     "value": 1,
+     "title": "Tries"
+    },
+    {
+     "value": 3,
+     "title": "Try Assists"
+    }
+   ],
+   "profile": [
+    {
+     "value": "55%",
+     "title": "Successful Passes",
+     "type": 1,
+     "key": "passes",
+     "raw": 104,
+     "top": 188,
+     "color": "#e4c644"
+    },
+    {
+     "value": "100%",
+     "title": "Pass Accuracy",
+     "type": 1,
+     "key": "pass_accuracy",
+     "raw": "100%",
+     "top": 0,
+     "color": "#479d6c"
+    },
+    {
+     "value": "76%",
+     "title": "Tackles Completed",
+     "type": 1,
+     "key": "totalSuccessfulTackles",
+     "raw": 13,
+     "top": 17,
+     "color": "#8ab24b"
+    },
+    {
+     "value": "84%",
+     "title": "Carries",
+     "type": 1,
+     "key": "carries",
+     "raw": 16,
+     "top": 19,
+     "color": "#6caa54"
+    },
+    {
+     "value": "50%",
+     "title": "Tries",
+     "type": 1,
+     "key": "tryScored",
+     "raw": 1,
+     "top": 2,
+     "color": "#f6c745"
+    },
+    {
+     "value": "100%",
+     "title": "Try Assists",
+     "type": 1,
+     "key": "tryAssist",
+     "raw": 3,
+     "top": 3,
+     "color": "#479d6c"
+    }
+   ]
+  },
+  "group": {
+   "groups": [
+    {
+     "title": "Attack",
+     "stats": [
+      {
+       "title": "Points",
+       "value": {
+        "value": 5,
+        "title": "Points"
+       },
+       "overall": {
+        "value": "29%",
+        "title": "Points",
+        "type": 1,
+        "key": "points",
+        "raw": 5,
+        "top": 17,
+        "color": "#e28938"
+       }
+      },
+      {
+       "title": "Tries",
+       "value": {
+        "value": 1,
+        "title": "Tries"
+       },
+       "overall": {
+        "value": "50%",
+        "title": "Tries",
+        "type": 1,
+        "key": "tryScored",
+        "raw": 1,
+        "top": 2,
+        "color": "#f6c745"
+       }
+      },
+      {
+       "title": "Line Breaks",
+       "value": {
+        "value": 2,
+        "title": "Line Breaks"
+       },
+       "overall": {
+        "value": "50%",
+        "title": "Line Breaks",
+        "type": 1,
+        "key": "cleanBreak",
+        "raw": 2,
+        "top": 4,
+        "color": "#f6c745"
+       }
+      },
+      {
+       "title": "Carries",
+       "value": {
+        "value": 16,
+        "title": "Carries"
+       },
+       "overall": {
+        "value": "84%",
+        "title": "Carries",
+        "type": 1,
+        "key": "carries",
+        "raw": 16,
+        "top": 19,
+        "color": "#6caa54"
+       }
+      },
+      {
+       "title": "Carries Per Minute",
+       "value": {
+        "value": 0.1,
+        "title": "Carries Per Minute"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Carries Per Minute",
+        "type": 1,
+        "key": "carries",
+        "raw": 0,
+        "top": 19,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Metres Carried",
+       "value": {
+        "value": 61,
+        "title": "Metres Carried"
+       },
+       "overall": {
+        "value": "67%",
+        "title": "Metres Carried",
+        "type": 1,
+        "key": "metresMade",
+        "raw": 61,
+        "top": 91,
+        "color": "#b0bb45"
+       }
+      },
+      {
+       "title": "Turnovers Won",
+       "value": {
+        "value": 2,
+        "title": "Turnovers Won"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Turnovers Won",
+        "type": 1,
+        "key": "turnoverWon",
+        "raw": 2,
+        "top": 2,
+        "color": "#479d6c"
+       }
+      },
+      {
+       "title": "Defenders Beaten",
+       "value": {
+        "value": 7,
+        "title": "Defenders Beaten"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Defenders Beaten",
+        "type": 1,
+        "key": "defenderBeaten",
+        "raw": 7,
+        "top": 7,
+        "color": "#479d6c"
+       }
+      },
+      {
+       "title": "Post Contact Metres",
+       "value": {
+        "value": 2,
+        "title": "Post Contact Metres"
+       },
+       "overall": {
+        "value": "13%",
+        "title": "Post Contact Metres",
+        "type": 1,
+        "key": "postContactMetres",
+        "raw": 2,
+        "top": 15,
+        "color": "#d75c37"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Defence",
+     "stats": [
+      {
+       "title": "Tackles Made",
+       "value": {
+        "value": 22,
+        "title": "Tackles Made"
+       },
+       "overall": {
+        "value": "85%",
+        "title": "Tackles Made",
+        "type": 1,
+        "key": "totalAttemptedTackles",
+        "raw": 22,
+        "top": 26,
+        "color": "#68a955"
+       }
+      },
+      {
+       "title": "Tackles Completed",
+       "value": {
+        "value": 13,
+        "title": "Tackles Completed"
+       },
+       "overall": {
+        "value": "76%",
+        "title": "Tackles Completed",
+        "type": 1,
+        "key": "totalSuccessfulTackles",
+        "raw": 13,
+        "top": 17,
+        "color": "#8ab24b"
+       }
+      },
+      {
+       "title": "Dominant Tackles",
+       "value": {
+        "value": 2,
+        "title": "Dominant Tackles"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Dominant Tackles",
+        "type": 1,
+        "key": "dominantTackleContact",
+        "raw": 2,
+        "top": 2,
+        "color": "#479d6c"
+       }
+      },
+      {
+       "title": "Tackles Per Minute",
+       "value": {
+        "value": 0.08,
+        "title": "Tackles Per Minute"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Tackles Per Minute",
+        "type": 1,
+        "key": "tackle",
+        "raw": 0,
+        "top": 17,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Turnovers Won",
+       "value": {
+        "value": 2,
+        "title": "Turnovers Won"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Turnovers Won",
+        "type": 1,
+        "key": "turnoverWon",
+        "raw": 2,
+        "top": 2,
+        "color": "#479d6c"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Passing",
+     "stats": [
+      {
+       "title": "Try Assists",
+       "value": {
+        "value": 3,
+        "title": "Try Assists"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Try Assists",
+        "type": 1,
+        "key": "tryAssist",
+        "raw": 3,
+        "top": 3,
+        "color": "#479d6c"
+       }
+      },
+      {
+       "title": "Successful Passes",
+       "value": {
+        "value": 104,
+        "title": "Successful Passes"
+       },
+       "overall": {
+        "value": "55%",
+        "title": "Successful Passes",
+        "type": 1,
+        "key": "passes",
+        "raw": 104,
+        "top": 188,
+        "color": "#e4c644"
+       }
+      },
+      {
+       "title": "Bad Passes",
+       "value": {
+        "value": 0,
+        "title": "Bad Passes"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Bad Passes",
+        "type": 1,
+        "key": "badPass",
+        "raw": 0,
+        "top": 1,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Pass Accuracy",
+       "value": {
+        "value": "100%",
+        "title": "Pass Accuracy"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Pass Accuracy",
+        "type": 1,
+        "key": "pass_accuracy",
+        "raw": "100%",
+        "top": 0,
+        "color": "#479d6c"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Kicking",
+     "stats": [
+      {
+       "title": "Successful Penalties",
+       "value": {
+        "value": 0,
+        "title": "Successful Penalties"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Successful Penalties",
+        "type": 1,
+        "key": "penaltyGoal",
+        "raw": 0,
+        "top": 1,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Successful Conversions",
+       "value": {
+        "value": 0,
+        "title": "Successful Conversions"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Successful Conversions",
+        "type": 1,
+        "key": "conversion",
+        "raw": 0,
+        "top": 7,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Kicks in Play",
+       "value": {
+        "value": 25,
+        "title": "Kicks in Play"
+       },
+       "overall": {
+        "value": "68%",
+        "title": "Kicks in Play",
+        "type": 1,
+        "key": "kicksInPlay",
+        "raw": 25,
+        "top": 37,
+        "color": "#abb945"
+       }
+      },
+      {
+       "title": "Drop Goals",
+       "value": {
+        "value": 0,
+        "title": "Drop Goals"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Drop Goals",
+        "type": 1,
+        "key": "dropGoal",
+        "raw": 0,
+        "top": 0,
+        "color": "#ce3d3b"
+       }
+      },
+      {
+       "title": "Goals Converted",
+       "value": {
+        "value": 0,
+        "title": "Goals Converted"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Goals Converted",
+        "type": 1,
+        "key": "successfulGoals",
+        "raw": 0,
+        "top": 8,
+        "color": "#cf403a"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Discipline",
+     "stats": [
+      {
+       "title": "Penalties Conceded",
+       "value": {
+        "value": 1,
+        "title": "Penalties Conceded"
+       },
+       "overall": {
+        "value": "50%",
+        "title": "Penalties Conceded",
+        "type": 1,
+        "key": "penaltyConceded",
+        "raw": 1,
+        "top": 2,
+        "color": "#f6c745"
+       }
+      },
+      {
+       "title": "Yellow Cards",
+       "value": {
+        "value": 0,
+        "title": "Yellow Cards"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Yellow Cards",
+        "type": 1,
+        "key": "yellowCard",
+        "raw": 0,
+        "top": 1,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Red Cards",
+       "value": {
+        "value": 0,
+        "title": "Red Cards"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Red Cards",
+        "type": 1,
+        "key": "redCard",
+        "raw": 0,
+        "top": 0,
+        "color": "#ce3d3b"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "competition": {
+   "rid": "114",
+   "oid": "114",
+   "ovid": "2146",
+   "name": "Nations Championship",
+   "logo": "https://eu-cdn.rugbypass.com/images/competitions/logos/png/nations-championship.png?v=1770695840",
+   "logoCircle": "https://eu-cdn.rugbypass.com/images/competitions/logos/circle/nations-championship.png?v=1770695854",
+   "season": {
+    "season": 202600,
+    "years": {
+     "2026": 2026
+    },
+    "label": "2026",
+    "completed": 1,
+    "standings": 1,
+    "started": 1,
+    "months": 0,
+    "games": 42
+   },
+   "stats": {
+    "success": 1,
+    "stats": {
+     "teamId": 5,
+     "tryScored": 1,
+     "points": 5,
+     "appearances": 4,
+     "minutesPlayed": 309,
+     "minutesPlayedFirstHalf": 160,
+     "minutesPlayedSecondHalf": 149,
+     "yellowCard": 1,
+     "penaltyConceded": 2,
+     "penaltyDefence": 2,
+     "foulPlay": 1,
+     "handsInRuck": 1,
+     "sinBinEnd": 1,
+     "carries": 49,
+     "metresMade": 164,
+     "passes": 255,
+     "offload": 7,
+     "tryAssist": 4,
+     "defenderBeaten": 13,
+     "cleanBreak": 7,
+     "totalTurnovers": 3,
+     "crossedGainline": 27,
+     "failedGainline": 15,
+     "neutral": 7,
+     "droppedBallUnforced": 2,
+     "handlingError": 2,
+     "dominantContact": 5,
+     "errors": 3,
+     "postContactMetres": 21,
+     "breakAssist": 4,
+     "carryDistance": 200,
+     "initialBreak": 5,
+     "metresInContact": 21,
+     "kickError": 1,
+     "kicksInPlay": 55,
+     "retainedKick": 14,
+     "fiftyTwentyTwoKick": 1,
+     "tryKick": 2,
+     "territorial": 26,
+     "kickBox": 36,
+     "contestable": 19,
+     "attackingKicks": 26,
+     "kickBounced": 15,
+     "kickChargedDown": 1,
+     "kickMetres": 1470,
+     "allKickMetres": 1470,
+     "tackle": 30,
+     "missedTackle": 5,
+     "turnoverWon": 2,
+     "tackleTurnoverWon": 1,
+     "dominantTackleContact": 1,
+     "totalAttemptedTackles": 43,
+     "totalSuccessfulTackles": 30,
+     "totalUnsuccessfulTackles": 13,
+     "jackalTurnoverWon": 1,
+     "outOfGame": 4,
+     "backInGame": 13,
+     "contestedBreakdown": 6,
+     "trapped": 4,
+     "upperBodyTackles": 30,
+     "lowerBodyTackles": 11,
+     "percentTackleMade": 69.77,
+     "percentLowerBodyTackles": 26.83,
+     "percentUpperBodyTackles": 73.17,
+     "lineoutsWonOwnThrow": 2,
+     "defensiveCatch": 1,
+     "restartCatch": 1,
+     "restartCatchSuccess": 1,
+     "duelDefence": 1,
+     "aerialContest": 1
+    },
+    "topPlayerStats": {
+     "tryScored": {
+      "id": 195298,
+      "value": 4
+     },
+     "points": {
+      "id": 100043,
+      "value": 53
+     },
+     "appearances": {
+      "id": 113737,
+      "value": 7
+     },
+     "minutesPlayed": {
+      "id": 140735,
+      "value": 443
+     },
+     "minutesPlayedSecondHalf": {
+      "id": 195298,
+      "value": 229
+     },
+     "carries": {
+      "id": 195298,
+      "value": 55
+     },
+     "metresMade": {
+      "id": 195298,
+      "value": 264
+     },
+     "passes": {
+      "id": 140735,
+      "value": 537
+     },
+     "defenderBeaten": {
+      "id": 229307,
+      "value": 16
+     },
+     "cleanBreak": {
+      "id": 229307,
+      "value": 8
+     },
+     "crossedGainline": {
+      "id": 195298,
+      "value": 34
+     },
+     "failedGainline": {
+      "id": 133163,
+      "value": 25
+     },
+     "carryDistance": {
+      "id": 195298,
+      "value": 402
+     },
+     "initialBreak": {
+      "id": 137493,
+      "value": 5
+     },
+     "tackle": {
+      "id": 229307,
+      "value": 51
+     },
+     "missedTackle": {
+      "id": 202316,
+      "value": 27
+     },
+     "turnoverWon": {
+      "id": 202316,
+      "value": 5
+     },
+     "interception": {
+      "id": 111662,
+      "value": 1
+     },
+     "totalAttemptedTackles": {
+      "id": 202316,
+      "value": 78
+     },
+     "totalSuccessfulTackles": {
+      "id": 229307,
+      "value": 51
+     },
+     "totalUnsuccessfulTackles": {
+      "id": 202316,
+      "value": 33
+     },
+     "outOfGame": {
+      "id": 202316,
+      "value": 18
+     },
+     "backInGame": {
+      "id": 216173,
+      "value": 28
+     },
+     "contestedBreakdown": {
+      "id": 195298,
+      "value": 9
+     },
+     "upperBodyTackles": {
+      "id": 133163,
+      "value": 53
+     },
+     "lowerBodyTackles": {
+      "id": 202316,
+      "value": 47
+     },
+     "percentTackleMade": {
+      "id": 239345,
+      "value": 100
+     },
+     "percentLowerBodyTackles": {
+      "id": 140735,
+      "value": 68.42
+     },
+     "percentUpperBodyTackles": {
+      "id": 239345,
+      "value": 100
+     },
+     "kicksInPlay": {
+      "id": 133163,
+      "value": 72
+     },
+     "territorial": {
+      "id": 133163,
+      "value": 37
+     },
+     "kickBox": {
+      "id": 113737,
+      "value": 58
+     },
+     "attackingKicks": {
+      "id": 113737,
+      "value": 44
+     },
+     "kickBounced": {
+      "id": 133163,
+      "value": 17
+     },
+     "kickMetres": {
+      "id": 133163,
+      "value": 2124
+     },
+     "allKickMetres": {
+      "id": 133163,
+      "value": 2191
+     },
+     "minutesPlayedFirstHalf": {
+      "id": 113737,
+      "value": 280
+     },
+     "yellowCard": {
+      "id": 113737,
+      "value": 1
+     },
+     "penaltyConceded": {
+      "id": 140735,
+      "value": 5
+     },
+     "penaltyDefence": {
+      "id": 140735,
+      "value": 5
+     },
+     "penaltyOffence": {
+      "id": 202316,
+      "value": 2
+     },
+     "deliberateKnockOn": {
+      "id": 113737,
+      "value": 1
+     },
+     "notReleasing": {
+      "id": 113737,
+      "value": 1
+     },
+     "offside": {
+      "id": 140735,
+      "value": 4
+     },
+     "sinBinEnd": {
+      "id": 113737,
+      "value": 1
+     },
+     "offload": {
+      "id": 113737,
+      "value": 7
+     },
+     "tryAssist": {
+      "id": 133163,
+      "value": 9
+     },
+     "totalTurnovers": {
+      "id": 113737,
+      "value": 8
+     },
+     "neutral": {
+      "id": 195298,
+      "value": 8
+     },
+     "badPass": {
+      "id": 134407,
+      "value": 2
+     },
+     "lostBallForced": {
+      "id": 216173,
+      "value": 2
+     },
+     "droppedBallUnforced": {
+      "id": 133163,
+      "value": 4
+     },
+     "attemptedInterception": {
+      "id": 113737,
+      "value": 1
+     },
+     "handlingError": {
+      "id": 110891,
+      "value": 8
+     },
+     "dominantContact": {
+      "id": 195298,
+      "value": 8
+     },
+     "errors": {
+      "id": 113737,
+      "value": 8
+     },
+     "postContactMetres": {
+      "id": 195298,
+      "value": 45
+     },
+     "breakAssist": {
+      "id": 113737,
+      "value": 10
+     },
+     "metresInContact": {
+      "id": 195298,
+      "value": 45
+     },
+     "kickError": {
+      "id": 100043,
+      "value": 3
+     },
+     "retainedKick": {
+      "id": 191534,
+      "value": 15
+     },
+     "contestable": {
+      "id": 191534,
+      "value": 32
+     },
+     "kickChargedDown": {
+      "id": 216173,
+      "value": 3
+     },
+     "tackleTurnoverWon": {
+      "id": 202316,
+      "value": 3
+     },
+     "dominantTackleContact": {
+      "id": 202316,
+      "value": 4
+     },
+     "counterRuck": {
+      "id": 113737,
+      "value": 1
+     },
+     "trapped": {
+      "id": 133163,
+      "value": 8
+     },
+     "attackingCatch": {
+      "id": 195298,
+      "value": 7
+     },
+     "restartCatch": {
+      "id": 113737,
+      "value": 2
+     },
+     "restartCatchSuccess": {
+      "id": 113737,
+      "value": 2
+     },
+     "tapBack": {
+      "id": 195298,
+      "value": 2
+     },
+     "tapBackSuccess": {
+      "id": 100043,
+      "value": 2
+     },
+     "aerialContest": {
+      "id": 195298,
+      "value": 13
+     },
+     "aerialContestWon": {
+      "id": 100043,
+      "value": 2
+     },
+     "percentAerialContestWon": {
+      "id": 188057,
+      "value": 100
+     },
+     "notRollingAway": {
+      "id": 188057,
+      "value": 1
+     },
+     "lostInRuckOrMaul": {
+      "id": 178772,
+      "value": 2
+     },
+     "tryKick": {
+      "id": 137493,
+      "value": 2
+     },
+     "jackalPenaltyWon": {
+      "id": 191534,
+      "value": 2
+     },
+     "defensiveCatch": {
+      "id": 195298,
+      "value": 9
+     },
+     "defensiveCatchSuccess": {
+      "id": 195298,
+      "value": 5
+     },
+     "duelDefence": {
+      "id": 195298,
+      "value": 4
+     },
+     "duelDefenceSuccess": {
+      "id": 195298,
+      "value": 1
+     },
+     "conversion": {
+      "id": 100043,
+      "value": 18
+     },
+     "missedConversion": {
+      "id": 219485,
+      "value": 5
+     },
+     "goalAttempts": {
+      "id": 100043,
+      "value": 27
+     },
+     "missedGoals": {
+      "id": 219485,
+      "value": 6
+     },
+     "successfulGoals": {
+      "id": 100043,
+      "value": 22
+     },
+     "percentGoals": {
+      "id": 161973,
+      "value": 100
+     },
+     "offFeetAtRuck": {
+      "id": 224905,
+      "value": 1
+     },
+     "wrongSideAtRuck": {
+      "id": 224905,
+      "value": 1
+     },
+     "carriedInTouch": {
+      "id": 224905,
+      "value": 1
+     },
+     "otherError": {
+      "id": 119506,
+      "value": 1
+     },
+     "foulPlay": {
+      "id": 133163,
+      "value": 1
+     },
+     "wonClean": {
+      "id": 133163,
+      "value": 2
+     },
+     "lineoutThrowsWon": {
+      "id": 133163,
+      "value": 2
+     },
+     "penaltyKickMetres": {
+      "id": 100043,
+      "value": 283
+     },
+     "accidentalKnockOn": {
+      "id": 190215,
+      "value": 1
+     },
+     "lineoutsWonOwnThrow": {
+      "id": 202316,
+      "value": 3
+     },
+     "penaltyGoal": {
+      "id": 100043,
+      "value": 4
+     },
+     "missedPenaltyGoal": {
+      "id": 100043,
+      "value": 1
+     },
+     "forwardPass": {
+      "id": 100043,
+      "value": 1
+     },
+     "restartOppCollection": {
+      "id": 100043,
+      "value": 8
+     },
+     "totalRestarts": {
+      "id": 100043,
+      "value": 8
+     },
+     "restart22m": {
+      "id": 100043,
+      "value": 1
+     },
+     "restart50m": {
+      "id": 100043,
+      "value": 6
+     },
+     "restartGoalLine": {
+      "id": 100043,
+      "value": 1
+     },
+     "handsInRuck": {
+      "id": 137493,
+      "value": 1
+     },
+     "fiftyTwentyTwoKick": {
+      "id": 137493,
+      "value": 1
+     },
+     "jackalTurnoverWon": {
+      "id": 137493,
+      "value": 1
+     },
+     "obstruction": {
+      "id": 110891,
+      "value": 1
+     },
+     "scrumOffence": {
+      "id": 236573,
+      "value": 1
+     },
+     "freeKick": {
+      "id": 236573,
+      "value": 1
+     },
+     "carriedOver": {
+      "id": 229255,
+      "value": 1
+     },
+     "missedDropGoal": {
+      "id": 219485,
+      "value": 1
+     },
+     "throwFront": {
+      "id": 200298,
+      "value": 1
+     },
+     "redCard": {
+      "id": 161973,
+      "value": 1
+     },
+     "offsideAtKick": {
+      "id": 202316,
+      "value": 1
+     }
+    }
+   },
+   "epoch": 1795970400
+  },
+  "main": {
+   "totalMinsPlayed": 309,
+   "main": [
+    {
+     "value": 255,
+     "title": "Successful Passes"
+    },
+    {
+     "value": "100%",
+     "title": "Pass Accuracy"
+    },
+    {
+     "value": 30,
+     "title": "Tackles Completed"
+    },
+    {
+     "value": 49,
+     "title": "Carries"
+    },
+    {
+     "value": 1,
+     "title": "Tries"
+    },
+    {
+     "value": 4,
+     "title": "Try Assists"
+    }
+   ],
+   "profile": [
+    {
+     "value": "47%",
+     "title": "Successful Passes",
+     "type": 1,
+     "key": "passes",
+     "raw": 255,
+     "top": 537,
+     "color": "#f2be43"
+    },
+    {
+     "value": "100%",
+     "title": "Pass Accuracy",
+     "type": 1,
+     "key": "pass_accuracy",
+     "raw": "100%",
+     "top": 0,
+     "color": "#479d6c"
+    },
+    {
+     "value": "59%",
+     "title": "Tackles Completed",
+     "type": 1,
+     "key": "totalSuccessfulTackles",
+     "raw": 30,
+     "top": 51,
+     "color": "#d3c243"
+    },
+    {
+     "value": "89%",
+     "title": "Carries",
+     "type": 1,
+     "key": "carries",
+     "raw": 49,
+     "top": 55,
+     "color": "#5ca65b"
+    },
+    {
+     "value": "25%",
+     "title": "Tries",
+     "type": 1,
+     "key": "tryScored",
+     "raw": 1,
+     "top": 4,
+     "color": "#e07d37"
+    },
+    {
+     "value": "44%",
+     "title": "Try Assists",
+     "type": 1,
+     "key": "tryAssist",
+     "raw": 4,
+     "top": 9,
+     "color": "#f0b540"
+    }
+   ]
+  },
+  "group": {
+   "groups": [
+    {
+     "title": "Attack",
+     "stats": [
+      {
+       "title": "Points",
+       "value": {
+        "value": 5,
+        "title": "Points"
+       },
+       "overall": {
+        "value": "9%",
+        "title": "Points",
+        "type": 1,
+        "key": "points",
+        "raw": 5,
+        "top": 53,
+        "color": "#d35038"
+       }
+      },
+      {
+       "title": "Tries",
+       "value": {
+        "value": 1,
+        "title": "Tries"
+       },
+       "overall": {
+        "value": "25%",
+        "title": "Tries",
+        "type": 1,
+        "key": "tryScored",
+        "raw": 1,
+        "top": 4,
+        "color": "#e07d37"
+       }
+      },
+      {
+       "title": "Line Breaks",
+       "value": {
+        "value": 7,
+        "title": "Line Breaks"
+       },
+       "overall": {
+        "value": "88%",
+        "title": "Line Breaks",
+        "type": 1,
+        "key": "cleanBreak",
+        "raw": 7,
+        "top": 8,
+        "color": "#5fa759"
+       }
+      },
+      {
+       "title": "Carries",
+       "value": {
+        "value": 49,
+        "title": "Carries"
+       },
+       "overall": {
+        "value": "89%",
+        "title": "Carries",
+        "type": 1,
+        "key": "carries",
+        "raw": 49,
+        "top": 55,
+        "color": "#5ca65b"
+       }
+      },
+      {
+       "title": "Carries Per Minute",
+       "value": {
+        "value": 0.16,
+        "title": "Carries Per Minute"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Carries Per Minute",
+        "type": 1,
+        "key": "carries",
+        "raw": 0,
+        "top": 55,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Metres Carried",
+       "value": {
+        "value": 164,
+        "title": "Metres Carried"
+       },
+       "overall": {
+        "value": "62%",
+        "title": "Metres Carried",
+        "type": 1,
+        "key": "metresMade",
+        "raw": 164,
+        "top": 264,
+        "color": "#c5bf44"
+       }
+      },
+      {
+       "title": "Turnovers Won",
+       "value": {
+        "value": 2,
+        "title": "Turnovers Won"
+       },
+       "overall": {
+        "value": "40%",
+        "title": "Turnovers Won",
+        "type": 1,
+        "key": "turnoverWon",
+        "raw": 2,
+        "top": 5,
+        "color": "#eca93d"
+       }
+      },
+      {
+       "title": "Defenders Beaten",
+       "value": {
+        "value": 13,
+        "title": "Defenders Beaten"
+       },
+       "overall": {
+        "value": "81%",
+        "title": "Defenders Beaten",
+        "type": 1,
+        "key": "defenderBeaten",
+        "raw": 13,
+        "top": 16,
+        "color": "#77ac51"
+       }
+      },
+      {
+       "title": "Post Contact Metres",
+       "value": {
+        "value": 21,
+        "title": "Post Contact Metres"
+       },
+       "overall": {
+        "value": "47%",
+        "title": "Post Contact Metres",
+        "type": 1,
+        "key": "postContactMetres",
+        "raw": 21,
+        "top": 45,
+        "color": "#f2be43"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Defence",
+     "stats": [
+      {
+       "title": "Tackles Made",
+       "value": {
+        "value": 43,
+        "title": "Tackles Made"
+       },
+       "overall": {
+        "value": "55%",
+        "title": "Tackles Made",
+        "type": 1,
+        "key": "totalAttemptedTackles",
+        "raw": 43,
+        "top": 78,
+        "color": "#e4c644"
+       }
+      },
+      {
+       "title": "Tackles Completed",
+       "value": {
+        "value": 30,
+        "title": "Tackles Completed"
+       },
+       "overall": {
+        "value": "59%",
+        "title": "Tackles Completed",
+        "type": 1,
+        "key": "totalSuccessfulTackles",
+        "raw": 30,
+        "top": 51,
+        "color": "#d3c243"
+       }
+      },
+      {
+       "title": "Dominant Tackles",
+       "value": {
+        "value": 1,
+        "title": "Dominant Tackles"
+       },
+       "overall": {
+        "value": "25%",
+        "title": "Dominant Tackles",
+        "type": 1,
+        "key": "dominantTackleContact",
+        "raw": 1,
+        "top": 4,
+        "color": "#e07d37"
+       }
+      },
+      {
+       "title": "Tackles Per Minute",
+       "value": {
+        "value": 0.1,
+        "title": "Tackles Per Minute"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Tackles Per Minute",
+        "type": 1,
+        "key": "tackle",
+        "raw": 0,
+        "top": 51,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Turnovers Won",
+       "value": {
+        "value": 2,
+        "title": "Turnovers Won"
+       },
+       "overall": {
+        "value": "40%",
+        "title": "Turnovers Won",
+        "type": 1,
+        "key": "turnoverWon",
+        "raw": 2,
+        "top": 5,
+        "color": "#eca93d"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Passing",
+     "stats": [
+      {
+       "title": "Try Assists",
+       "value": {
+        "value": 4,
+        "title": "Try Assists"
+       },
+       "overall": {
+        "value": "44%",
+        "title": "Try Assists",
+        "type": 1,
+        "key": "tryAssist",
+        "raw": 4,
+        "top": 9,
+        "color": "#f0b540"
+       }
+      },
+      {
+       "title": "Successful Passes",
+       "value": {
+        "value": 255,
+        "title": "Successful Passes"
+       },
+       "overall": {
+        "value": "47%",
+        "title": "Successful Passes",
+        "type": 1,
+        "key": "passes",
+        "raw": 255,
+        "top": 537,
+        "color": "#f2be43"
+       }
+      },
+      {
+       "title": "Bad Passes",
+       "value": {
+        "value": 0,
+        "title": "Bad Passes"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Bad Passes",
+        "type": 1,
+        "key": "badPass",
+        "raw": 0,
+        "top": 2,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Pass Accuracy",
+       "value": {
+        "value": "100%",
+        "title": "Pass Accuracy"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Pass Accuracy",
+        "type": 1,
+        "key": "pass_accuracy",
+        "raw": "100%",
+        "top": 0,
+        "color": "#479d6c"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Kicking",
+     "stats": [
+      {
+       "title": "Successful Penalties",
+       "value": {
+        "value": 0,
+        "title": "Successful Penalties"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Successful Penalties",
+        "type": 1,
+        "key": "penaltyGoal",
+        "raw": 0,
+        "top": 4,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Successful Conversions",
+       "value": {
+        "value": 0,
+        "title": "Successful Conversions"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Successful Conversions",
+        "type": 1,
+        "key": "conversion",
+        "raw": 0,
+        "top": 18,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Kicks in Play",
+       "value": {
+        "value": 55,
+        "title": "Kicks in Play"
+       },
+       "overall": {
+        "value": "76%",
+        "title": "Kicks in Play",
+        "type": 1,
+        "key": "kicksInPlay",
+        "raw": 55,
+        "top": 72,
+        "color": "#8ab24b"
+       }
+      },
+      {
+       "title": "Drop Goals",
+       "value": {
+        "value": 0,
+        "title": "Drop Goals"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Drop Goals",
+        "type": 1,
+        "key": "dropGoal",
+        "raw": 0,
+        "top": 0,
+        "color": "#ce3d3b"
+       }
+      },
+      {
+       "title": "Goals Converted",
+       "value": {
+        "value": 0,
+        "title": "Goals Converted"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Goals Converted",
+        "type": 1,
+        "key": "successfulGoals",
+        "raw": 0,
+        "top": 22,
+        "color": "#cf403a"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Discipline",
+     "stats": [
+      {
+       "title": "Penalties Conceded",
+       "value": {
+        "value": 2,
+        "title": "Penalties Conceded"
+       },
+       "overall": {
+        "value": "40%",
+        "title": "Penalties Conceded",
+        "type": 1,
+        "key": "penaltyConceded",
+        "raw": 2,
+        "top": 5,
+        "color": "#eca93d"
+       }
+      },
+      {
+       "title": "Yellow Cards",
+       "value": {
+        "value": 1,
+        "title": "Yellow Cards"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Yellow Cards",
+        "type": 1,
+        "key": "yellowCard",
+        "raw": 1,
+        "top": 1,
+        "color": "#479d6c"
+       }
+      },
+      {
+       "title": "Red Cards",
+       "value": {
+        "value": 0,
+        "title": "Red Cards"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Red Cards",
+        "type": 1,
+        "key": "redCard",
+        "raw": 0,
+        "top": 1,
+        "color": "#cf403a"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "competition": {
+   "rid": "102",
+   "oid": "203",
+   "ovid": "1002",
+   "name": "TOP 14",
+   "logo": "https://eu-cdn.rugbypass.com/images/competitions/logos/png/top-14.png?v=1762927429",
+   "logoCircle": "https://eu-cdn.rugbypass.com/images/competitions/logos/circle/top-14.png?v=1762927429",
+   "season": {
+    "season": 202501,
+    "years": {
+     "2025": 2025,
+     "2026": 2026
+    },
+    "label": "2025/26",
+    "completed": 1,
+    "standings": 1,
+    "started": 1,
+    "months": 0,
+    "games": 187
+   },
+   "stats": {
+    "success": 1,
+    "stats": {
+     "teamId": 4188,
+     "tryScored": 5,
+     "points": 25,
+     "appearances": 10,
+     "minutesPlayed": 481,
+     "minutesPlayedFirstHalf": 200,
+     "minutesPlayedSecondHalf": 281,
+     "yellowCard": 1,
+     "penaltyConceded": 1,
+     "penaltyDefence": 1,
+     "foulPlay": 1,
+     "sinBinEnd": 1,
+     "carries": 111,
+     "metresMade": 361,
+     "passes": 421,
+     "offload": 11,
+     "tryAssist": 12,
+     "defenderBeaten": 31,
+     "cleanBreak": 13,
+     "totalTurnovers": 14,
+     "crossedGainline": 50,
+     "failedGainline": 48,
+     "neutral": 13,
+     "badPass": 1,
+     "forwardPass": 1,
+     "lostBallForced": 1,
+     "droppedBallUnforced": 3,
+     "lostInRuckOrMaul": 1,
+     "accidentalKnockOn": 1,
+     "handlingError": 9,
+     "dominantContact": 10,
+     "errors": 14,
+     "postContactMetres": 48,
+     "breakAssist": 12,
+     "carryDistance": 474,
+     "metresInContact": 48,
+     "kickError": 4,
+     "kicksInPlay": 85,
+     "retainedKick": 20,
+     "fiftyTwentyTwoKick": 1,
+     "tryKick": 3,
+     "territorial": 41,
+     "kickBox": 57,
+     "contestable": 28,
+     "attackingKicks": 42,
+     "kickBounced": 28,
+     "penaltyKickMetres": 11,
+     "kickMetres": 2311,
+     "allKickMetres": 2322,
+     "tackle": 43,
+     "missedTackle": 5,
+     "turnoverWon": 6,
+     "interception": 1,
+     "tackleTurnoverWon": 3,
+     "totalAttemptedTackles": 56,
+     "totalSuccessfulTackles": 43,
+     "totalUnsuccessfulTackles": 13,
+     "jackalPenaltyWon": 1,
+     "outOfGame": 8,
+     "backInGame": 27,
+     "contestedBreakdown": 2,
+     "trapped": 1,
+     "upperBodyTackles": 37,
+     "lowerBodyTackles": 8,
+     "percentTackleMade": 76.79,
+     "percentLowerBodyTackles": 17.78,
+     "percentUpperBodyTackles": 82.22,
+     "lineoutsWonOwnThrow": 1,
+     "defensiveCatch": 4,
+     "defensiveCatchSuccess": 4,
+     "restartCatch": 4,
+     "restartCatchSuccess": 3
+    },
+    "topPlayerStats": {
+     "tryScored": {
+      "id": 109697,
+      "value": 13
+     },
+     "penaltyGoal": {
+      "id": 109697,
+      "value": 14
+     },
+     "missedPenaltyGoal": {
+      "id": 109697,
+      "value": 3
+     },
+     "missedDropGoal": {
+      "id": 243934,
+      "value": 1
+     },
+     "goalAttempts": {
+      "id": 109697,
+      "value": 63
+     },
+     "missedGoals": {
+      "id": 100043,
+      "value": 13
+     },
+     "successfulGoals": {
+      "id": 109697,
+      "value": 55
+     },
+     "points": {
+      "id": 109697,
+      "value": 189
+     },
+     "percentGoals": {
+      "id": 138386,
+      "value": 100
+     },
+     "appearances": {
+      "id": 243934,
+      "value": 26
+     },
+     "minutesPlayed": {
+      "id": 243934,
+      "value": 1836
+     },
+     "minutesPlayedFirstHalf": {
+      "id": 243934,
+      "value": 940
+     },
+     "minutesPlayedSecondHalf": {
+      "id": 243934,
+      "value": 896
+     },
+     "yellowCard": {
+      "id": 243934,
+      "value": 2
+     },
+     "redCard": {
+      "id": 243934,
+      "value": 1
+     },
+     "penaltyConceded": {
+      "id": 243934,
+      "value": 16
+     },
+     "penaltyDefence": {
+      "id": 243934,
+      "value": 12
+     },
+     "penaltyOffence": {
+      "id": 243819,
+      "value": 7
+     },
+     "deliberateKnockOn": {
+      "id": 243934,
+      "value": 2
+     },
+     "notRollingAway": {
+      "id": 183377,
+      "value": 2
+     },
+     "foulPlay": {
+      "id": 243934,
+      "value": 3
+     },
+     "handsInRuck": {
+      "id": 243934,
+      "value": 1
+     },
+     "offFeetAtRuck": {
+      "id": 256399,
+      "value": 2
+     },
+     "obstruction": {
+      "id": 243934,
+      "value": 1
+     },
+     "scrumOffence": {
+      "id": 182133,
+      "value": 10
+     },
+     "sinBinEnd": {
+      "id": 243934,
+      "value": 2
+     },
+     "freeKick": {
+      "id": 100512,
+      "value": 7
+     },
+     "carries": {
+      "id": 233130,
+      "value": 175
+     },
+     "metresMade": {
+      "id": 243819,
+      "value": 1233
+     },
+     "passes": {
+      "id": 153616,
+      "value": 1201
+     },
+     "offload": {
+      "id": 153616,
+      "value": 23
+     },
+     "tryAssist": {
+      "id": 153616,
+      "value": 13
+     },
+     "defenderBeaten": {
+      "id": 233130,
+      "value": 60
+     },
+     "cleanBreak": {
+      "id": 243819,
+      "value": 32
+     },
+     "totalTurnovers": {
+      "id": 243934,
+      "value": 35
+     },
+     "crossedGainline": {
+      "id": 233130,
+      "value": 97
+     },
+     "failedGainline": {
+      "id": 153616,
+      "value": 63
+     },
+     "neutral": {
+      "id": 243819,
+      "value": 47
+     },
+     "badPass": {
+      "id": 243934,
+      "value": 4
+     },
+     "carriedInTouch": {
+      "id": 243819,
+      "value": 6
+     },
+     "lostBallForced": {
+      "id": 161477,
+      "value": 4
+     },
+     "droppedBallUnforced": {
+      "id": 243819,
+      "value": 11
+     },
+     "lostInRuckOrMaul": {
+      "id": 233130,
+      "value": 6
+     },
+     "otherError": {
+      "id": 182133,
+      "value": 3
+     },
+     "handlingError": {
+      "id": 153616,
+      "value": 23
+     },
+     "dominantContact": {
+      "id": 233130,
+      "value": 20
+     },
+     "errors": {
+      "id": 243934,
+      "value": 35
+     },
+     "postContactMetres": {
+      "id": 233130,
+      "value": 122
+     },
+     "breakAssist": {
+      "id": 243934,
+      "value": 20
+     },
+     "carryDistance": {
+      "id": 243819,
+      "value": 1500
+     },
+     "metresInContact": {
+      "id": 233130,
+      "value": 122
+     },
+     "kickError": {
+      "id": 243934,
+      "value": 15
+     },
+     "kicksInPlay": {
+      "id": 243934,
+      "value": 283
+     },
+     "retainedKick": {
+      "id": 243934,
+      "value": 34
+     },
+     "fiftyTwentyTwoKick": {
+      "id": 233130,
+      "value": 3
+     },
+     "tryKick": {
+      "id": 137493,
+      "value": 3
+     },
+     "territorial": {
+      "id": 243934,
+      "value": 172
+     },
+     "kickBox": {
+      "id": 243934,
+      "value": 189
+     },
+     "contestable": {
+      "id": 243934,
+      "value": 69
+     },
+     "attackingKicks": {
+      "id": 161477,
+      "value": 110
+     },
+     "kickBounced": {
+      "id": 243934,
+      "value": 52
+     },
+     "kickChargedDown": {
+      "id": 243934,
+      "value": 12
+     },
+     "penaltyKickMetres": {
+      "id": 184178,
+      "value": 632
+     },
+     "kickMetres": {
+      "id": 243934,
+      "value": 7938
+     },
+     "allKickMetres": {
+      "id": 243934,
+      "value": 7942
+     },
+     "tackle": {
+      "id": 243934,
+      "value": 136
+     },
+     "missedTackle": {
+      "id": 243934,
+      "value": 51
+     },
+     "turnoverWon": {
+      "id": 233130,
+      "value": 9
+     },
+     "interception": {
+      "id": 109697,
+      "value": 4
+     },
+     "tackleTurnoverWon": {
+      "id": 116177,
+      "value": 5
+     },
+     "dominantTackleContact": {
+      "id": 243819,
+      "value": 8
+     },
+     "totalAttemptedTackles": {
+      "id": 243934,
+      "value": 229
+     },
+     "totalSuccessfulTackles": {
+      "id": 243934,
+      "value": 136
+     },
+     "totalUnsuccessfulTackles": {
+      "id": 243934,
+      "value": 93
+     },
+     "outOfGame": {
+      "id": 243934,
+      "value": 27
+     },
+     "backInGame": {
+      "id": 116177,
+      "value": 69
+     },
+     "contestedBreakdown": {
+      "id": 233130,
+      "value": 24
+     },
+     "trapped": {
+      "id": 243934,
+      "value": 20
+     },
+     "upperBodyTackles": {
+      "id": 116177,
+      "value": 82
+     },
+     "lowerBodyTackles": {
+      "id": 182133,
+      "value": 66
+     },
+     "percentTackleMade": {
+      "id": 116177,
+      "value": 80.82
+     },
+     "percentLowerBodyTackles": {
+      "id": 250502,
+      "value": 100
+     },
+     "percentUpperBodyTackles": {
+      "id": 141676,
+      "value": 100
+     },
+     "wonClean": {
+      "id": 243934,
+      "value": 5
+     },
+     "lostNotStraight": {
+      "id": 243934,
+      "value": 1
+     },
+     "lineoutLostFreeKick": {
+      "id": 243934,
+      "value": 1
+     },
+     "lineoutsWonOwnThrow": {
+      "id": 100043,
+      "value": 5
+     },
+     "lineoutThrowsWon": {
+      "id": 243934,
+      "value": 5
+     },
+     "lineoutThrowsLost": {
+      "id": 243934,
+      "value": 2
+     },
+     "throwFront": {
+      "id": 243934,
+      "value": 3
+     },
+     "restartOppError": {
+      "id": 212775,
+      "value": 2
+     },
+     "restartOppCollection": {
+      "id": 184178,
+      "value": 15
+     },
+     "restartOwnError": {
+      "id": 243934,
+      "value": 1
+     },
+     "totalRestarts": {
+      "id": 184178,
+      "value": 16
+     },
+     "restartsRetained": {
+      "id": 212775,
+      "value": 2
+     },
+     "restart50m": {
+      "id": 184178,
+      "value": 13
+     },
+     "restartGoalLine": {
+      "id": 184178,
+      "value": 3
+     },
+     "percentRestartsRetained": {
+      "id": 109697,
+      "value": 100
+     },
+     "attackingCatch": {
+      "id": 243819,
+      "value": 12
+     },
+     "attackingCatchSuccess": {
+      "id": 243819,
+      "value": 3
+     },
+     "defensiveCatch": {
+      "id": 243819,
+      "value": 35
+     },
+     "defensiveCatchSuccess": {
+      "id": 243819,
+      "value": 25
+     },
+     "restartCatch": {
+      "id": 100043,
+      "value": 14
+     },
+     "restartCatchSuccess": {
+      "id": 100043,
+      "value": 14
+     },
+     "tapBack": {
+      "id": 243819,
+      "value": 3
+     },
+     "duelDefence": {
+      "id": 233130,
+      "value": 7
+     },
+     "duelDefenceSuccess": {
+      "id": 243934,
+      "value": 2
+     },
+     "tapBackSuccess": {
+      "id": 244430,
+      "value": 2
+     },
+     "aerialContest": {
+      "id": 243819,
+      "value": 21
+     },
+     "aerialContestWon": {
+      "id": 243819,
+      "value": 5
+     },
+     "percentAerialContestWon": {
+      "id": 154619,
+      "value": 100
+     },
+     "forwardPass": {
+      "id": 138386,
+      "value": 3
+     },
+     "carriedOver": {
+      "id": 182133,
+      "value": 2
+     },
+     "accidentalKnockOn": {
+      "id": 100919,
+      "value": 2
+     },
+     "jackalTurnoverWon": {
+      "id": 233130,
+      "value": 4
+     },
+     "counterRuck": {
+      "id": 188057,
+      "value": 2
+     },
+     "missedConversion": {
+      "id": 100043,
+      "value": 11
+     },
+     "dissent": {
+      "id": 160800,
+      "value": 1
+     },
+     "offside": {
+      "id": 153616,
+      "value": 4
+     },
+     "dissentAdvance": {
+      "id": 126169,
+      "value": 2
+     },
+     "restartKickInTouch": {
+      "id": 160800,
+      "value": 1
+     },
+     "wrongSideAtRuck": {
+      "id": 243819,
+      "value": 2
+     },
+     "attemptedInterception": {
+      "id": 154619,
+      "value": 1
+     },
+     "jackalPenaltyWon": {
+      "id": 138386,
+      "value": 3
+     },
+     "notReleasing": {
+      "id": 243819,
+      "value": 5
+     },
+     "offsideAtKick": {
+      "id": 110169,
+      "value": 1
+     },
+     "collapsingMaul": {
+      "id": 110169,
+      "value": 1
+     },
+     "5SecondRule": {
+      "id": 110169,
+      "value": 1
+     },
+     "conversion": {
+      "id": 109697,
+      "value": 41
+     },
+     "lineoutOffence": {
+      "id": 138386,
+      "value": 1
+     },
+     "wonTap": {
+      "id": 138386,
+      "value": 1
+     },
+     "throwMiddle": {
+      "id": 138386,
+      "value": 1
+     },
+     "lostClean": {
+      "id": 120396,
+      "value": 1
+     },
+     "wrongSideAtMaul": {
+      "id": 233130,
+      "value": 1
+     },
+     "otherOffence": {
+      "id": 182133,
+      "value": 2
+     },
+     "restartRetained": {
+      "id": 109697,
+      "value": 1
+     },
+     "restart22m": {
+      "id": 109697,
+      "value": 1
+     },
+     "restartNot10": {
+      "id": 229647,
+      "value": 1
+     }
+    }
+   },
+   "epoch": 1782586800
+  },
+  "main": {
+   "totalMinsPlayed": 481,
+   "main": [
+    {
+     "value": 421,
+     "title": "Successful Passes"
+    },
+    {
+     "value": "100%",
+     "title": "Pass Accuracy"
+    },
+    {
+     "value": 43,
+     "title": "Tackles Completed"
+    },
+    {
+     "value": 111,
+     "title": "Carries"
+    },
+    {
+     "value": 5,
+     "title": "Tries"
+    },
+    {
+     "value": 12,
+     "title": "Try Assists"
+    }
+   ],
+   "profile": [
+    {
+     "value": "35%",
+     "title": "Successful Passes",
+     "type": 1,
+     "key": "passes",
+     "raw": 421,
+     "top": 1201,
+     "color": "#e89b3b"
+    },
+    {
+     "value": "100%",
+     "title": "Pass Accuracy",
+     "type": 1,
+     "key": "pass_accuracy",
+     "raw": "100%",
+     "top": 0,
+     "color": "#479d6c"
+    },
+    {
+     "value": "32%",
+     "title": "Tackles Completed",
+     "type": 1,
+     "key": "totalSuccessfulTackles",
+     "raw": 43,
+     "top": 136,
+     "color": "#e59139"
+    },
+    {
+     "value": "63%",
+     "title": "Carries",
+     "type": 1,
+     "key": "carries",
+     "raw": 111,
+     "top": 175,
+     "color": "#c1be44"
+    },
+    {
+     "value": "38%",
+     "title": "Tries",
+     "type": 1,
+     "key": "tryScored",
+     "raw": 5,
+     "top": 13,
+     "color": "#eaa33c"
+    },
+    {
+     "value": "92%",
+     "title": "Try Assists",
+     "type": 1,
+     "key": "tryAssist",
+     "raw": 12,
+     "top": 13,
+     "color": "#54a45f"
+    }
+   ]
+  },
+  "group": {
+   "groups": [
+    {
+     "title": "Attack",
+     "stats": [
+      {
+       "title": "Points",
+       "value": {
+        "value": 25,
+        "title": "Points"
+       },
+       "overall": {
+        "value": "13%",
+        "title": "Points",
+        "type": 1,
+        "key": "points",
+        "raw": 25,
+        "top": 189,
+        "color": "#d75c37"
+       }
+      },
+      {
+       "title": "Tries",
+       "value": {
+        "value": 5,
+        "title": "Tries"
+       },
+       "overall": {
+        "value": "38%",
+        "title": "Tries",
+        "type": 1,
+        "key": "tryScored",
+        "raw": 5,
+        "top": 13,
+        "color": "#eaa33c"
+       }
+      },
+      {
+       "title": "Line Breaks",
+       "value": {
+        "value": 13,
+        "title": "Line Breaks"
+       },
+       "overall": {
+        "value": "41%",
+        "title": "Line Breaks",
+        "type": 1,
+        "key": "cleanBreak",
+        "raw": 13,
+        "top": 32,
+        "color": "#edac3e"
+       }
+      },
+      {
+       "title": "Carries",
+       "value": {
+        "value": 111,
+        "title": "Carries"
+       },
+       "overall": {
+        "value": "63%",
+        "title": "Carries",
+        "type": 1,
+        "key": "carries",
+        "raw": 111,
+        "top": 175,
+        "color": "#c1be44"
+       }
+      },
+      {
+       "title": "Carries Per Minute",
+       "value": {
+        "value": 0.23,
+        "title": "Carries Per Minute"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Carries Per Minute",
+        "type": 1,
+        "key": "carries",
+        "raw": 0,
+        "top": 175,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Metres Carried",
+       "value": {
+        "value": 361,
+        "title": "Metres Carried"
+       },
+       "overall": {
+        "value": "29%",
+        "title": "Metres Carried",
+        "type": 1,
+        "key": "metresMade",
+        "raw": 361,
+        "top": 1233,
+        "color": "#e28938"
+       }
+      },
+      {
+       "title": "Turnovers Won",
+       "value": {
+        "value": 6,
+        "title": "Turnovers Won"
+       },
+       "overall": {
+        "value": "67%",
+        "title": "Turnovers Won",
+        "type": 1,
+        "key": "turnoverWon",
+        "raw": 6,
+        "top": 9,
+        "color": "#b0bb45"
+       }
+      },
+      {
+       "title": "Defenders Beaten",
+       "value": {
+        "value": 31,
+        "title": "Defenders Beaten"
+       },
+       "overall": {
+        "value": "52%",
+        "title": "Defenders Beaten",
+        "type": 1,
+        "key": "defenderBeaten",
+        "raw": 31,
+        "top": 60,
+        "color": "#f3ca45"
+       }
+      },
+      {
+       "title": "Post Contact Metres",
+       "value": {
+        "value": 48,
+        "title": "Post Contact Metres"
+       },
+       "overall": {
+        "value": "39%",
+        "title": "Post Contact Metres",
+        "type": 1,
+        "key": "postContactMetres",
+        "raw": 48,
+        "top": 122,
+        "color": "#eca63d"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Defence",
+     "stats": [
+      {
+       "title": "Tackles Made",
+       "value": {
+        "value": 56,
+        "title": "Tackles Made"
+       },
+       "overall": {
+        "value": "24%",
+        "title": "Tackles Made",
+        "type": 1,
+        "key": "totalAttemptedTackles",
+        "raw": 56,
+        "top": 229,
+        "color": "#de7a37"
+       }
+      },
+      {
+       "title": "Tackles Completed",
+       "value": {
+        "value": 43,
+        "title": "Tackles Completed"
+       },
+       "overall": {
+        "value": "32%",
+        "title": "Tackles Completed",
+        "type": 1,
+        "key": "totalSuccessfulTackles",
+        "raw": 43,
+        "top": 136,
+        "color": "#e59139"
+       }
+      },
+      {
+       "title": "Dominant Tackles",
+       "value": {
+        "value": 0,
+        "title": "Dominant Tackles"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Dominant Tackles",
+        "type": 1,
+        "key": "dominantTackleContact",
+        "raw": 0,
+        "top": 8,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Tackles Per Minute",
+       "value": {
+        "value": 0.09,
+        "title": "Tackles Per Minute"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Tackles Per Minute",
+        "type": 1,
+        "key": "tackle",
+        "raw": 0,
+        "top": 136,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Turnovers Won",
+       "value": {
+        "value": 6,
+        "title": "Turnovers Won"
+       },
+       "overall": {
+        "value": "67%",
+        "title": "Turnovers Won",
+        "type": 1,
+        "key": "turnoverWon",
+        "raw": 6,
+        "top": 9,
+        "color": "#b0bb45"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Passing",
+     "stats": [
+      {
+       "title": "Try Assists",
+       "value": {
+        "value": 12,
+        "title": "Try Assists"
+       },
+       "overall": {
+        "value": "92%",
+        "title": "Try Assists",
+        "type": 1,
+        "key": "tryAssist",
+        "raw": 12,
+        "top": 13,
+        "color": "#54a45f"
+       }
+      },
+      {
+       "title": "Successful Passes",
+       "value": {
+        "value": 421,
+        "title": "Successful Passes"
+       },
+       "overall": {
+        "value": "35%",
+        "title": "Successful Passes",
+        "type": 1,
+        "key": "passes",
+        "raw": 421,
+        "top": 1201,
+        "color": "#e89b3b"
+       }
+      },
+      {
+       "title": "Bad Passes",
+       "value": {
+        "value": 1,
+        "title": "Bad Passes"
+       },
+       "overall": {
+        "value": "25%",
+        "title": "Bad Passes",
+        "type": 1,
+        "key": "badPass",
+        "raw": 1,
+        "top": 4,
+        "color": "#e07d37"
+       }
+      },
+      {
+       "title": "Pass Accuracy",
+       "value": {
+        "value": "100%",
+        "title": "Pass Accuracy"
+       },
+       "overall": {
+        "value": "100%",
+        "title": "Pass Accuracy",
+        "type": 1,
+        "key": "pass_accuracy",
+        "raw": "100%",
+        "top": 0,
+        "color": "#479d6c"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Kicking",
+     "stats": [
+      {
+       "title": "Successful Penalties",
+       "value": {
+        "value": 0,
+        "title": "Successful Penalties"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Successful Penalties",
+        "type": 1,
+        "key": "penaltyGoal",
+        "raw": 0,
+        "top": 14,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Successful Conversions",
+       "value": {
+        "value": 0,
+        "title": "Successful Conversions"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Successful Conversions",
+        "type": 1,
+        "key": "conversion",
+        "raw": 0,
+        "top": 41,
+        "color": "#cf403a"
+       }
+      },
+      {
+       "title": "Kicks in Play",
+       "value": {
+        "value": 85,
+        "title": "Kicks in Play"
+       },
+       "overall": {
+        "value": "30%",
+        "title": "Kicks in Play",
+        "type": 1,
+        "key": "kicksInPlay",
+        "raw": 85,
+        "top": 283,
+        "color": "#e48b39"
+       }
+      },
+      {
+       "title": "Drop Goals",
+       "value": {
+        "value": 0,
+        "title": "Drop Goals"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Drop Goals",
+        "type": 1,
+        "key": "dropGoal",
+        "raw": 0,
+        "top": 0,
+        "color": "#ce3d3b"
+       }
+      },
+      {
+       "title": "Goals Converted",
+       "value": {
+        "value": 0,
+        "title": "Goals Converted"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Goals Converted",
+        "type": 1,
+        "key": "successfulGoals",
+        "raw": 0,
+        "top": 55,
+        "color": "#cf403a"
+       }
+      }
+     ]
+    },
+    {
+     "title": "Discipline",
+     "stats": [
+      {
+       "title": "Penalties Conceded",
+       "value": {
+        "value": 1,
+        "title": "Penalties Conceded"
+       },
+       "overall": {
+        "value": "6%",
+        "title": "Penalties Conceded",
+        "type": 1,
+        "key": "penaltyConceded",
+        "raw": 1,
+        "top": 16,
+        "color": "#d14939"
+       }
+      },
+      {
+       "title": "Yellow Cards",
+       "value": {
+        "value": 1,
+        "title": "Yellow Cards"
+       },
+       "overall": {
+        "value": "50%",
+        "title": "Yellow Cards",
+        "type": 1,
+        "key": "yellowCard",
+        "raw": 1,
+        "top": 2,
+        "color": "#f6c745"
+       }
+      },
+      {
+       "title": "Red Cards",
+       "value": {
+        "value": 0,
+        "title": "Red Cards"
+       },
+       "overall": {
+        "value": "2%",
+        "title": "Red Cards",
+        "type": 1,
+        "key": "redCard",
+        "raw": 0,
+        "top": 1,
+        "color": "#cf403a"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+]
