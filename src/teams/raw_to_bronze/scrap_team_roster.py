@@ -18,7 +18,6 @@ def scrap_team_roster(BRONZE_PATH:Path, team) -> None:
     #retrieve team metadata
 
     scrap_team_metadata(BRONZE_PATH, team, soup)
-    return
 
     # retrieve players list
 

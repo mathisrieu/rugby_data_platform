@@ -4,8 +4,8 @@ import subprocess
 import pytest
 
 
-def test_dbt_project_exposes_only_gold_model():
-    """Ensure the expected Gold model is the only discovered model."""
+def test_dbt_project_exposes_expected_gold_models():
+    """Ensure the expected Gold models are the only discovered models."""
     if shutil.which("dbt") is None:
         pytest.skip("dbt is not installed in this environment")
 
@@ -31,4 +31,7 @@ def test_dbt_project_exposes_only_gold_model():
         if line.strip().startswith("rugby_data.")
     }
 
-    assert models == {"rugby_data.gold.dbt-competition-stats"}
+    assert models == {
+        "rugby_data.gold.dbt-competition-stats",
+        "rugby_data.gold.players_metadata",
+    }
