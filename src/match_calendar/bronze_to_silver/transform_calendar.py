@@ -1,4 +1,3 @@
-import locale
 import logging
 import sys
 from datetime import datetime
@@ -7,6 +6,26 @@ from pathlib import Path
 import pandas as pd
 
 logger = logging.getLogger(__name__)
+
+
+# Mois français : parsing sans locale système (absente de l'image Docker python:3.12-slim)
+FRENCH_MONTHS = {
+    "janvier": 1, "février": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6,
+    "juillet": 7, "août": 8, "septembre": 9, "octobre": 10, "novembre": 11, "décembre": 12,
+}
+
+
+def parse_french_date(text: str) -> datetime:
+    """Convertit une date AllRugby (ex : "samedi 5 septembre 2026", "dimanche 1er mars 2027")."""
+    parts = text.strip().lower().split()
+    if len(parts) != 4:
+        raise ValueError(f"Date au format inattendu : {text!r}")
+
+    _, day, month, year = parts
+    if month not in FRENCH_MONTHS:
+        raise ValueError(f"Mois inconnu dans la date : {text!r}")
+
+    return datetime(int(year), FRENCH_MONTHS[month], int(day.removesuffix("er")))
 
 
 def transform_calendar (BRONZE_PATH, SILVER_PATH, match_to_add_filepath, competition, season) -> pd.DataFrame :
@@ -47,19 +66,7 @@ def transform_calendar (BRONZE_PATH, SILVER_PATH, match_to_add_filepath, competi
 
     # colonne date
 
-    locale.setlocale(locale.LC_TIME, "fr_FR.UTF-8")
-
-    dates = df["date"]
-
-    new_dates = []
-    for date in dates:
-        date1 = date.replace("1er","1")
-        date_obj = datetime.strptime(date1, "%A %d %B %Y")
-        new_format = date_obj.strftime("%d-%m-%Y")
-        new_dates.append(new_format)
-
-
-    df["date"] = new_dates
+    df["date"] = [parse_french_date(date).strftime("%d-%m-%Y") for date in df["date"]]
 
 
 
