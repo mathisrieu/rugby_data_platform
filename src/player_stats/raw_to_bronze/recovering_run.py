@@ -7,7 +7,10 @@ import pandas as pd
 
 from src.config import load_config
 from src.player_stats.raw_to_bronze.error_handling import write_error_file
-from src.player_stats.raw_to_bronze.scrap_player_stats import scrap_player_stats
+from src.player_stats.raw_to_bronze.scrap_player_stats import (
+    NoStatsForSeason,
+    scrap_player_stats,
+)
 from src.recovering.resolve_scrapping_errors import resolve_scrapping_errors
 from src.teams.team_aliases import load_team_aliases, to_rugbypass_team
 from src.utils.logging import setup_logging
@@ -74,6 +77,10 @@ def recovering_run(ENV:str) -> None:
             scrap_player_stats(player_name, team_name, player_url, competition, competition_name, season, config.BRONZE_PATH)
             logger.info(f"Scrapping success for player : {player_name}")
 
+
+        except NoStatsForSeason as error:
+            # URL retrouvée mais pas de stats pour la saison : rien à reprendre, ne pas réécrire l'erreur
+            logger.warning(f"No stats for player : {player_name}. {error}")
 
         except Exception as error: # noqa: BLE001
             logger.error(f"Scrapping error for player : {player_name}. Error : {error}")
