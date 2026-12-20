@@ -11,6 +11,14 @@ from utils.scrapping_config import config_scrap
 logger = logging.getLogger(__name__)
 
 
+class NoStatsForSeason(RuntimeError):
+    """Page lue correctement, mais sans stats pour cette compétition et cette saison.
+
+    Cas normal pour une partie des joueurs (remplaçant non entré, joueur sans stats sur RugbyPass) :
+    recovering ne peut rien y faire. Distinct d'une erreur technique (404, balise absente, URL vide...).
+    """
+
+
 def season_years(season: str) -> set[int]:
     """Saison projet "2026-2027" -> {2026, 2027}."""
     return {int(year) for year in season.split("-")}
@@ -57,9 +65,9 @@ def scrap_player_stats(player_name:str, team_name:str, player_url:str, competiti
 
     stats_complet = find_competition_stats(data_json, competition_name, season)
 
-    # Pas d'entrée pour cette compétition et cette saison : erreur (reprise par recovering), jamais un faux succès
+    # Pas d'entrée pour cette compétition et cette saison : signalé (jamais un faux succès), compté à part par run.py
     if stats_complet is None:
-        raise RuntimeError(f"Aucune stat '{competition_name}' pour la saison {season} sur la page {player_url}")
+        raise NoStatsForSeason(f"Aucune stat '{competition_name}' pour la saison {season} sur la page {player_url}")
 
     stats_complet["player_url"] = player_url
 

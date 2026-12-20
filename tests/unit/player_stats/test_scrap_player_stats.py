@@ -8,7 +8,10 @@ from bs4 import BeautifulSoup
 
 from src.player_stats.bronze_to_silver.transform import clean_json
 from src.player_stats.raw_to_bronze import scrap_player_stats as scraper
-from src.player_stats.raw_to_bronze.scrap_player_stats import find_competition_stats
+from src.player_stats.raw_to_bronze.scrap_player_stats import (
+    NoStatsForSeason,
+    find_competition_stats,
+)
 
 # Extrait réel de #app-comp-stats (RugbyPass, décembre 2026) : libellés de saison au format "2026/27"
 FIXTURE = Path(__file__).parents[2] / "fixtures/rugbypass/app_comp_stats_2026-12.json"
@@ -59,7 +62,7 @@ def test_scrap_without_matching_season_fails_and_writes_nothing(tmp_path, monkey
     """Avant : aucun fichier, aucune erreur, et "Scrapping success" dans les logs."""
     _fake_page(monkeypatch, comp_stats)
 
-    with pytest.raises(RuntimeError, match="Aucune stat 'TOP 14' pour la saison 2027-2028"):
+    with pytest.raises(NoStatsForSeason, match="Aucune stat .TOP 14. pour la saison 2027-2028"):
         scraper.scrap_player_stats("antoine-dupont", "toulouse", URL, "top-14", "TOP 14", "2027-2028", tmp_path)
 
     assert not (tmp_path / "player_stats").exists()
