@@ -9,6 +9,7 @@ from src.config import load_config
 from src.player_stats.raw_to_bronze.error_handling import write_error_file
 from src.player_stats.raw_to_bronze.scrap_player_stats import scrap_player_stats
 from src.recovering.resolve_scrapping_errors import resolve_scrapping_errors
+from src.teams.team_aliases import load_team_aliases, to_rugbypass_team
 from src.utils.logging import setup_logging
 
 
@@ -33,7 +34,9 @@ def recovering_run(ENV:str) -> None:
         logger.info("** Recovering pipeline done **")
         return
 
-    resolve_scrapping_errors(config.ERRORS_PATH, config.SILVER_PATH)
+    team_aliases = load_team_aliases(config.CONTEXT_PATH)
+
+    resolve_scrapping_errors(config.ERRORS_PATH, config.SILVER_PATH, team_aliases)
 
     df = pd.read_csv(scrapping_errors_filepath, delimiter=',')
 
@@ -54,11 +57,15 @@ def recovering_run(ENV:str) -> None:
         season = player[4]
 
 
+        # Remis à zéro pour chaque joueur : sinon un joueur introuvable héritait de l'URL du joueur précédent
+        player_url = None
+        rugbypass_team = to_rugbypass_team(team_name, team_aliases)
+
         for team in team_rosters :
-            if team.get("team")==team_name:
-                for player in team["players"]:
-                    if player.get("player_name")==player_name:
-                        player_url = player.get("player_url")
+            if team.get("team")==rugbypass_team:
+                for roster_player in team["players"]:
+                    if roster_player.get("player_name")==player_name:
+                        player_url = roster_player.get("player_url")
 
 
         # scrapping player stats

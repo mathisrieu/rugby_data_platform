@@ -5,6 +5,7 @@ from src.config import load_config
 from src.players_per_match.bronze_to_silver.transform_players_per_match import (
     transform_players_per_match,
 )
+from src.teams.team_aliases import load_team_aliases
 from src.utils.logging import setup_logging
 
 
@@ -27,6 +28,8 @@ def run(ENV : str, competition:str, season:str) -> None:
     season_folder = config.BRONZE_PATH / Path(f"players_per_match/{competition}/saison-{season}")
 
 
+    team_aliases = load_team_aliases(config.CONTEXT_PATH)
+
     failed_matches = []
 
     for match_folder in season_folder.rglob("*") :
@@ -35,7 +38,7 @@ def run(ENV : str, competition:str, season:str) -> None:
 
             #transformations on the file (bronze to silver)
             try:
-                transform_players_per_match(match_folder, config.BRONZE_PATH, config.SILVER_PATH)
+                transform_players_per_match(match_folder, config.BRONZE_PATH, config.SILVER_PATH, team_aliases)
 
                 (match_folder / "to_do.flag").unlink()
                 logger.info(f"bronze->silver OK for this match : {match_folder}")

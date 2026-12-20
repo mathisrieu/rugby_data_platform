@@ -5,6 +5,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from src.teams.team_aliases import to_rugbypass_team
+
 
 def _normaliser_texte(value: str) -> str:
     value = unicodedata.normalize("NFKD", str(value))
@@ -61,20 +63,40 @@ def _trouver_rugbypass_url(player_name, players):
 
 
 
-def transform_players_per_match(match_folder, BRONZE_PATH, SILVER_PATH) -> None:
+def transform_players_per_match(match_folder, BRONZE_PATH, SILVER_PATH, team_aliases: dict[str, str] | None = None) -> None:
 
 
     team_roster_path = SILVER_PATH / 'teams/teams_rosters.json'
+
+    # Les effectifs sont un prérequis : le DAG teams doit avoir tourné avant le premier pipeline stats
+    if not team_roster_path.is_file():
+        raise FileNotFoundError(f"Effectifs introuvables : {team_roster_path}. Lancer le DAG teams au préalable.")
+
+    df_team_roster = pd.read_json(team_roster_path)
 
     match_folder = match_folder.relative_to(BRONZE_PATH)
 
     match_folder_bronze = BRONZE_PATH / match_folder
     match_folder_silver = SILVER_PATH / match_folder
-    
-
-    os.makedirs(match_folder_silver, exist_ok=True)
 
     files = list(Path(match_folder_bronze).glob("*.json"))
+
+    # Équipe de la feuille de match (libellé AllRugby) → équipe des effectifs (slug RugbyPass).
+    # Vérifié pour toutes les équipes avant d'écrire quoi que ce soit (mode strict).
+    rugbypass_teams = {file.stem: to_rugbypass_team(file.stem, team_aliases or {}) for file in files}
+    missing_teams = {
+        allrugby_label: rugbypass_team
+        for allrugby_label, rugbypass_team in rugbypass_teams.items()
+        if rugbypass_team not in set(df_team_roster["team"])
+    }
+    if missing_teams:
+        raise ValueError(
+            f"Équipes absentes des effectifs (libellé AllRugby → équipe RugbyPass) : {missing_teams}. "
+            "Ajouter l'équipe à context/teams.csv puis relancer le DAG teams, "
+            "ou ajouter l'alias dans context/team_aliases.csv."
+        )
+
+    os.makedirs(match_folder_silver, exist_ok=True)
 
 
     for file in files:
@@ -96,9 +118,7 @@ def transform_players_per_match(match_folder, BRONZE_PATH, SILVER_PATH) -> None:
 
         # Mapping with team roster file, in order to retrieve the player name as it is required by rugbypass
 
-        df_team_roster = pd.read_json(team_roster_path)
-
-        players = df_team_roster.loc[df_team_roster["team"] == team_name, "players"].values[0]
+        players = df_team_roster.loc[df_team_roster["team"] == rugbypass_teams[team_name], "players"].values[0]
 
         players_list = [p["player_name"] for p in players]
 

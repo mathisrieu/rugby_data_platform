@@ -5,9 +5,10 @@ from pathlib import Path
 import pandas as pd
 
 from src.recovering.scrapping_functions import find_player_url
+from src.teams.team_aliases import to_rugbypass_team
 
 
-def resolve_scrapping_errors(ERRORS_FOLDER:Path, SILVER_PATH:Path):
+def resolve_scrapping_errors(ERRORS_FOLDER:Path, SILVER_PATH:Path, team_aliases: dict[str, str] | None = None):
 
     df = pd.read_csv(ERRORS_FOLDER / "scrapping_errors.csv", delimiter=',')
 
@@ -27,7 +28,8 @@ def resolve_scrapping_errors(ERRORS_FOLDER:Path, SILVER_PATH:Path):
 
         if player_url is not None :
             for team in team_rosters :
-                if team["team"]==player[1]:
+                # team_name est le libellé AllRugby, les effectifs utilisent le slug RugbyPass
+                if team["team"]==to_rugbypass_team(team_name, team_aliases or {}):
                     team["players"].append(
                         {
                         "player_name": str(player_name),
