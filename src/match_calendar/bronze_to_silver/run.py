@@ -31,13 +31,16 @@ def run(ENV: str, competition:str, season:str) -> None :
 
     # Define matches to load -------------------------------------------------------
 
+    config.TMP_PATH.mkdir(parents=True, exist_ok=True)
     match_to_add_filepath = config.TMP_PATH / Path(f"match_to_add_{competition}.csv")
 
     try:
         define_match_to_load(config.BRONZE_PATH, config.SILVER_PATH, match_to_add_filepath, competition, season)
 
     except Exception :
+        # Ne pas continuer : sans le fichier, la suite conclurait à tort "No match to add" (tâche verte)
         logger.exception("Error during function 'define_match_to_load' ")
+        raise
 
     # Exit if no matches to load ---------------------------------------------------
 

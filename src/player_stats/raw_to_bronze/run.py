@@ -38,6 +38,7 @@ def run(ENV:str, competition:str, season:str) -> None:
         logger.info(f"Matches to process : {matches_to_process}")
     except Exception :
         logger.exception("Error during function 'define_matches_to_process' ")
+        raise
 
 
     for match in matches_to_process:

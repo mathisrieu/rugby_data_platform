@@ -25,9 +25,15 @@ def recovering_run(ENV:str) -> None:
 
     logger.info("** Launching recovering pipeline **")
 
-    resolve_scrapping_errors(config.ERRORS_PATH, config.SILVER_PATH)
-
     scrapping_errors_filepath = config.ERRORS_PATH / "scrapping_errors.csv"
+
+    # Le fichier n'est créé qu'à la première erreur de scraping : son absence est le cas normal
+    if not scrapping_errors_filepath.exists():
+        logger.info("Aucune erreur de scraping à reprendre")
+        logger.info("** Recovering pipeline done **")
+        return
+
+    resolve_scrapping_errors(config.ERRORS_PATH, config.SILVER_PATH)
 
     df = pd.read_csv(scrapping_errors_filepath, delimiter=',')
 
