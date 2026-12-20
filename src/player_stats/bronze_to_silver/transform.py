@@ -23,7 +23,10 @@ def clean_json(json_path:Path, BRONZE_PATH:Path, SILVER_PATH:Path) -> None:
         del data["competition"][key]
 
     #cleaning season dict
-    data["competition"]["season"] = data["competition"]["season"]["label"]
+    # Construit à partir des années, pas du libellé : RugbyPass est passé de "2026/2027" à "2026/27",
+    # le Gold garde ainsi toujours le même format ("2026/2027", ou "2026" pour une saison sur une année)
+    season_years = sorted(int(year) for year in data["competition"]["season"]["years"].values())
+    data["competition"]["season"] = "/".join(str(year) for year in season_years)
 
     #cleaning stats dict
     data["team_id"] = data["competition"]["stats"]["stats"]["teamId"]
