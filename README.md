@@ -25,21 +25,6 @@ Plateforme ELT de bout en bout qui collecte des statistiques de rugby sur le web
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    S["RugbyPass<br/>AllRugby"] --> B["Bronze<br/>données brutes"]
-    B --> SI["Silver<br/>JSON nettoyés"]
-    SI --> G["Gold<br/>Parquet"]
-    G --> L["Azure Data Lake<br/>Storage Gen2"]
-    L --> P["Power BI"]
-
-    PY["Python<br/>Requests, BeautifulSoup, pandas"] -. collecte et nettoyage .-> B
-    PY -.-> SI
-    DBT["dbt + DuckDB"] -. modélisation .-> G
-    AF["Apache Airflow"] -. orchestre .-> PY
-    AF -. orchestre .-> DBT
-```
-
 | Couche | Contenu | Traitement |
 |---|---|---|
 | **Bronze** | Données brutes telles que collectées (JSON, HTML) | Python : scraping |
@@ -88,17 +73,18 @@ Un DAG de statistiques est généré pour chaque couple compétition/saison déc
 
 ```mermaid
 flowchart LR
-    GH["GitHub Actions"] -- "build, test, push" --> R["GHCR<br/>image worker"]
-    A["VM Airflow"] -- "DockerOperator (SSH)" --> W["VM worker<br/>conteneurs ETL + dbt"]
-    R -- "pull" --> W
+    GH["GitHub Actions"] -- "build, test, push" --> R["GHCR"]
+    R -- "pull des DAGs" --> A["VM Airflow"]
+    R -- "pull de l'image worker" --> W["VM worker<br/>conteneurs ETL + dbt"]
+    A -- "DockerOperator (SSH)" --> W
     W <--> F["Azure Files<br/>Bronze / Silver / Gold"]
-    W -- "synchronisation Gold" --> L["ADLS Gen2"]
+    F -- "synchronisation Gold" --> L["ADLS Gen2"]
     L --> P["Power BI"]
 ```
 
 | Composant | Rôle |
 |---|---|
-| VM Airflow | Héberge Apache Airflow dans un conteneur Docker. Orchestre les DAGs sans exécuter le code métier. |
+| VM Airflow | Héberge Apache Airflow dans un conteneur Docker et récupère les DAGs depuis GHCR. Orchestre les DAGs sans exécuter le code métier. |
 | VM worker | Exécute chaque tâche dans un conteneur de l'image `rugby-data-stats` (code ETL et dbt, sans Airflow). |
 | Azure Files | Espace de travail du pipeline : Bronze, Silver, Gold, référentiels et logs. Monté dans chaque conteneur sur `/app/data`. |
 | Azure Data Lake Storage Gen2 | Copie de référence de la couche Gold (production uniquement), lue par Power BI. Accès par identité managée, sans secret. |
@@ -106,7 +92,7 @@ flowchart LR
 **CI/CD.**
 - Chaque pull request lance le lint, les tests Python, les tests des DAGs Airflow et la validation des modèles dbt.
 - Chaque push sur `main` construit l'image du worker, la soumet à un smoke test sans réseau puis la publie sur GitHub Container Registry (`:latest` et `:sha-<commit>`).
-- Chaque exécution de DAG récupère la dernière image avant de démarrer.
+- La VM Airflow récupère les DAGs depuis GHCR, et chaque exécution de DAG récupère la dernière image du worker avant de démarrer.
 
 **Environnements.** Les données sont isolées par environnement (`DEV`, `INT`, `AP`, `PROD`), choisi par la Variable Airflow `ENV` ou par la variable `RUGBY_ENV`. Tous les chemins sont construits dans [`src/config.py`](src/config.py).
 
